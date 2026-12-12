@@ -1,0 +1,7 @@
+# settings, tags and backups are personal
+*.config.json
+*.bak
+backups/
+auto-tags.json
+*.otf
+*.ttf

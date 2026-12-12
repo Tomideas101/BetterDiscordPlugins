@@ -1,0 +1,8209 @@
+{
+ "same": {
+  "sleep": "sleeping",
+  "sleeps": "sleeping",
+  "asleep": "sleeping",
+  "nap": "sleeping",
+  "eepy": "sleepy",
+  "goodnight": "good night",
+  "bedtime": "bed time",
+  "mimir": "a mimir",
+  "mimido": "a mimir",
+  "yawn": "yawning",
+  "dance": "dancing",
+  "dances": "dancing",
+  "jam": "vibing",
+  "jamming": "vibing",
+  "vibe": "vibing",
+  "catjam": "cat jam",
+  "bailando": "dancing",
+  "baile": "dancing",
+  "pedro": "dancing",
+  "laugh": "laughing",
+  "lol": "laughing",
+  "lmao": "laughing",
+  "lmfao": "laughing",
+  "haha": "laughing",
+  "hahaha": "laughing",
+  "rofl": "laughing",
+  "risa": "laughing",
+  "jaja": "laughing",
+  "cry": "crying",
+  "cries": "crying",
+  "tears": "crying",
+  "sob": "sobbing",
+  "sadness": "sad",
+  "sadge": "sad",
+  "depression": "depressed",
+  "triste": "sad",
+  "llorando": "crying",
+  "unhappy": "sad",
+  "happiness": "happy",
+  "joy": "happy",
+  "yay": "happy",
+  "excitement": "excited",
+  "feliz": "happy",
+  "smiles": "smiling",
+  "celebrate": "celebrating",
+  "celebration": "celebrating",
+  "bday": "birthday",
+  "anger": "angry",
+  "pissed": "angry",
+  "furious": "angry",
+  "raging": "rage",
+  "enojado": "angry",
+  "hiss": "hissing",
+  "scowl": "grumpy",
+  "shock": "shocked",
+  "surprise": "surprised",
+  "gasp": "shocked",
+  "shook": "shocked",
+  "pog": "surprised",
+  "poggers": "surprised",
+  "sorprendido": "surprised",
+  "scare": "scared",
+  "afraid": "scared",
+  "fear": "scared",
+  "frightened": "scared",
+  "terror": "terrified",
+  "miedo": "scared",
+  "confuse": "confused",
+  "confusion": "confused",
+  "huhh": "huh",
+  "wut": "what",
+  "wth": "wtf",
+  "tiredness": "tired",
+  "exhausted": "tired",
+  "cansado": "tired",
+  "loving": "love",
+  "hugs": "hug",
+  "cuddle": "cuddling",
+  "cuddles": "cuddling",
+  "snuggle": "cuddling",
+  "kisses": "kiss",
+  "smooch": "kissing",
+  "besos": "kiss",
+  "beso": "kiss",
+  "abrazo": "hug",
+  "iloveyou": "i love you",
+  "amor": "love",
+  "adorable": "cute",
+  "aww": "cute",
+  "kawaii": "cute",
+  "cutie": "cute",
+  "lindo": "cute",
+  "tierno": "cute",
+  "goofy": "silly",
+  "derp": "silly",
+  "dork": "silly",
+  "hilarious": "funny",
+  "blep": "tongue out",
+  "lick": "licking",
+  "licks": "licking",
+  "kitty": "kitten",
+  "kitties": "kittens",
+  "gato": "cat",
+  "gatito": "kitten",
+  "gata": "cat",
+  "michi": "cat",
+  "meme cat": "cat",
+  "catto": "cat",
+  "feline": "cat",
+  "maxwell": "cat",
+  "doggo": "dog",
+  "doge": "shiba",
+  "pup": "puppy",
+  "perro": "dog",
+  "shibe": "shiba",
+  "retriever": "golden retriever",
+  "wiener": "dachshund",
+  "bun": "bunny",
+  "bunnies": "rabbits",
+  "ducky": "duck",
+  "quack": "duck",
+  "monke": "monkey",
+  "chimp": "monkey",
+  "ape": "monkey",
+  "mono": "monkey",
+  "birb": "bird",
+  "parrot": "bird",
+  "seagull": "bird",
+  "chicks": "chick",
+  "eat": "eating",
+  "eats": "eating",
+  "nom": "eating",
+  "munch": "munching",
+  "hunger": "hungry",
+  "chew": "eating",
+  "drinks": "drinking",
+  "sip": "drinking",
+  "comiendo": "eating",
+  "snack": "food",
+  "run": "running",
+  "runs": "running",
+  "zoom": "zoomies",
+  "chasing": "chase",
+  "fall": "falling",
+  "falls": "falling",
+  "fell": "falling",
+  "fly": "flying",
+  "flies": "flying",
+  "jumps": "jumping",
+  "swim": "swimming",
+  "drive": "driving",
+  "walks": "walking",
+  "walk": "walking",
+  "climb": "climbing",
+  "spin": "spinning",
+  "spins": "spinning",
+  "roll": "rolling",
+  "rotating": "spinning",
+  "scream": "screaming",
+  "screams": "screaming",
+  "yell": "yelling",
+  "shout": "yelling",
+  "grito": "screaming",
+  "stare": "staring",
+  "stares": "staring",
+  "look": "staring",
+  "gaze": "staring",
+  "peek": "peeking",
+  "hide": "hiding",
+  "hidden": "hiding",
+  "punches": "punch",
+  "slaps": "slap",
+  "slapping": "slap",
+  "smack": "slap",
+  "hits": "hit",
+  "kick": "fight",
+  "fights": "fighting",
+  "bonking": "bonk",
+  "shoot": "shooting",
+  "shot": "shooting",
+  "guns": "gun",
+  "pistol": "gun",
+  "glock": "gun",
+  "rifle": "gun",
+  "swords": "sword",
+  "explode": "explosion",
+  "explodes": "explosion",
+  "exploding": "explosion",
+  "kaboom": "explosion",
+  "nuke": "nuclear",
+  "bombs": "bomb",
+  "flames": "fire",
+  "burn": "burning",
+  "wave": "waving",
+  "hey": "hi",
+  "hola": "hello",
+  "bonjour": "hello",
+  "greetings": "greeting",
+  "goodbye": "bye",
+  "byebye": "bye",
+  "adios": "bye",
+  "chau": "bye",
+  "leave": "leaving",
+  "leaves": "leaving",
+  "disappear": "disappearing",
+  "vanish": "disappearing",
+  "dip": "leaving",
+  "nod": "nodding",
+  "yeah": "yes",
+  "yup": "yes",
+  "stfu": "shut up",
+  "shush": "shh",
+  "quiet": "silence",
+  "yap": "yapping",
+  "yapper": "yapping",
+  "yappin": "yapping",
+  "blah": "yapping",
+  "beg": "begging",
+  "pls": "please",
+  "plz": "please",
+  "pray": "praying",
+  "prayer": "praying",
+  "porfavor": "please",
+  "pet": "petting",
+  "pets": "petting",
+  "patting": "pat pat",
+  "headpat": "head pat",
+  "headpats": "head pat",
+  "pats": "pat pat",
+  "sunglass": "sunglasses",
+  "shades": "sunglasses",
+  "drip": "swag",
+  "smoke": "smoking",
+  "smokes": "smoking",
+  "cig": "cigarette",
+  "cigarettes": "cigarette",
+  "flex": "flexing",
+  "workout": "gym",
+  "gains": "gym",
+  "swole": "muscles",
+  "buff": "muscles",
+  "flirt": "flirting",
+  "blush": "blushing",
+  "embarrassing": "embarrassed",
+  "typingcat": "typing",
+  "type": "typing",
+  "types": "typing",
+  "gamergirl": "gamer",
+  "csgo": "cs go",
+  "cs2": "cs go",
+  "counterstrike": "cs go",
+  "ow2": "overwatch",
+  "lol worlds": "league of legends",
+  "fart": "poop",
+  "puke": "vomit",
+  "gross": "disgust",
+  "disgusted": "disgust",
+  "ew": "disgust",
+  "eww": "disgust",
+  "creep": "creepy",
+  "horror": "scary",
+  "peaky": "peaky blinders",
+  "shelby": "tommy shelby",
+  "goku": "dragon ball",
+  "spunchbob": "spongebob",
+  "esponja": "spongebob",
+  "simpsons": "the simpsons",
+  "homero": "homer simpson",
+  "bart": "the simpsons",
+  "batman": "lego batman",
+  "xmas": "christmas",
+  "navidad": "christmas",
+  "rickrolled": "rickroll",
+  "ratoncito": "mouse",
+  "speechbubble": "speech bubble"
+ },
+ "known": [
+  "cat",
+  "cats",
+  "kitten",
+  "kittens",
+  "bingus",
+  "garfield",
+  "larry",
+  "dog",
+  "dogs",
+  "puppy",
+  "white dog",
+  "golden retriever",
+  "dachshund",
+  "german shepherd",
+  "shiba",
+  "borzoi",
+  "rabbit",
+  "rabbits",
+  "bunny",
+  "monkey",
+  "gorilla",
+  "orangutan",
+  "monke",
+  "sniper monkey",
+  "sad",
+  "crying",
+  "sobbing",
+  "sad eyes",
+  "upset",
+  "despair",
+  "steam sad",
+  "depressed",
+  "alone",
+  "lonely",
+  "happy",
+  "smiling",
+  "smile",
+  "excited",
+  "celebrating",
+  "yippee",
+  "happy cat",
+  "steam happy",
+  "angry",
+  "mad",
+  "rage",
+  "grumpy",
+  "hissing",
+  "annoyed",
+  "aggressive",
+  "angry emoji",
+  "shocked",
+  "surprised",
+  "surprise",
+  "astonished",
+  "wow",
+  "omg",
+  "oh my god",
+  "holy moly",
+  "disbelief",
+  "unbelievable",
+  "horrified",
+  "scared",
+  "terrified",
+  "panic",
+  "nervous",
+  "trembling",
+  "shivering",
+  "confused",
+  "huh",
+  "what",
+  "wat",
+  "guh",
+  "whar",
+  "wtf",
+  "tired",
+  "sleepy",
+  "sleeping",
+  "yawning",
+  "good night",
+  "a mimir",
+  "bed time",
+  "time to sleep",
+  "falling asleep",
+  "zzz",
+  "love",
+  "kiss",
+  "kissing",
+  "hug",
+  "hugging",
+  "cuddling",
+  "heart",
+  "hearts",
+  "heart hands",
+  "in love",
+  "couple",
+  "i love you",
+  "love you",
+  "smooches",
+  "heart locket",
+  "my beloved",
+  "cute",
+  "funny",
+  "silly",
+  "weird face",
+  "silly face",
+  "dumb face",
+  "laughing",
+  "giggling",
+  "hehe",
+  "hehehe",
+  "giggle",
+  "eeheehee",
+  "evil laugh",
+  "heheheha",
+  "mwehehe",
+  "trying not to laugh",
+  "smug",
+  "smirk",
+  "grin",
+  "judging",
+  "side eye",
+  "suspicious",
+  "sus",
+  "squinting",
+  "unimpressed",
+  "staring",
+  "blank stare",
+  "thousand yard stare",
+  "staring down",
+  "looking at you",
+  "evil",
+  "evil smile",
+  "devil",
+  "demon",
+  "menacing",
+  "evil plan",
+  "scheming",
+  "threat",
+  "pointing gun",
+  "aiming",
+  "gun",
+  "shotgun",
+  "toy gun",
+  "shooting",
+  "knife",
+  "sword",
+  "hammer",
+  "fighting",
+  "fight",
+  "punch",
+  "punching",
+  "slap",
+  "hitting",
+  "hit",
+  "attack",
+  "bonk",
+  "boxing",
+  "kung fu",
+  "martial arts",
+  "fighting stance",
+  "explosion",
+  "boom",
+  "bomb",
+  "nuclear",
+  "exploding",
+  "grenade",
+  "fire",
+  "burning",
+  "on fire",
+  "flamethrower",
+  "blue fire",
+  "purple fire",
+  "green fire",
+  "dancing",
+  "twerk",
+  "disco",
+  "party",
+  "rave",
+  "milly rock",
+  "macarena",
+  "vibing",
+  "cat jam",
+  "head bobbing",
+  "groove",
+  "running",
+  "running away",
+  "chase",
+  "zoomies",
+  "fast",
+  "very fast",
+  "coming at you",
+  "running at you",
+  "jumping",
+  "jump",
+  "trampoline",
+  "bouncing",
+  "bounce",
+  "falling",
+  "fail",
+  "clumsy",
+  "stumbling",
+  "trip",
+  "crash",
+  "flying",
+  "plane",
+  "flight",
+  "skydiving",
+  "jumping out",
+  "eating",
+  "hungry",
+  "food",
+  "munching",
+  "delicious",
+  "food bowl",
+  "kibble",
+  "drinking",
+  "drink",
+  "soda",
+  "coke",
+  "pepsi",
+  "beer",
+  "thirsty",
+  "burger",
+  "hamburger",
+  "pizza",
+  "hash brown",
+  "mcdonalds",
+  "fast food",
+  "potato chips",
+  "chips bag",
+  "sandwich",
+  "bread",
+  "baguette",
+  "toast",
+  "bagel",
+  "cat sandwich",
+  "cake",
+  "ice cream",
+  "candy",
+  "cookies",
+  "lollipop",
+  "popsicle",
+  "bath",
+  "bathtub",
+  "bath time",
+  "shower",
+  "wet cat",
+  "foam",
+  "bubbles",
+  "rain",
+  "storm",
+  "umbrella",
+  "snow",
+  "winter",
+  "frozen",
+  "ice",
+  "snowman",
+  "snowball",
+  "winter hat",
+  "christmas",
+  "santa",
+  "merry christmas",
+  "christmas tree",
+  "ornament",
+  "birthday",
+  "happy birthday",
+  "party hat",
+  "congratulations",
+  "congrats",
+  "congrat",
+  "applause",
+  "clapping",
+  "impressed",
+  "hi",
+  "hello",
+  "greeting",
+  "waving",
+  "haii",
+  "howdy",
+  "meowdy",
+  "bye",
+  "leaving",
+  "disappearing",
+  "walking away",
+  "im out",
+  "vanished",
+  "nope",
+  "finger wag",
+  "shaking head",
+  "nuh uh",
+  "disagree",
+  "refusing",
+  "yes",
+  "yep",
+  "nodding",
+  "agree",
+  "heck yeah",
+  "hell yeah",
+  "oh yeah",
+  "on god",
+  "please",
+  "begging",
+  "praying",
+  "shut up",
+  "silence",
+  "shh",
+  "finger on lips",
+  "yapping",
+  "talking",
+  "talking too much",
+  "ranting",
+  "rambling",
+  "thinking",
+  "think about it",
+  "waiting",
+  "ignored",
+  "blocked",
+  "talking to a wall",
+  "nobody listening",
+  "block",
+  "sorry",
+  "im sorry",
+  "apology",
+  "crazy",
+  "insane",
+  "the voices",
+  "i am going insane",
+  "asylum",
+  "padded room",
+  "steam crazy",
+  "shaking",
+  "stressed",
+  "stupid",
+  "dumb",
+  "brain damage",
+  "smart",
+  "nerd",
+  "erm actually",
+  "cringe",
+  "awkward",
+  "cool",
+  "sunglasses",
+  "swag",
+  "deal with it",
+  "awesome",
+  "chill",
+  "relaxed",
+  "calm",
+  "chilling",
+  "cozy",
+  "chill guy",
+  "shy",
+  "blushing",
+  "embarrassed",
+  "covering face",
+  "flirting",
+  "rizz",
+  "wink",
+  "winking",
+  "seductive",
+  "rizz face",
+  "gaming",
+  "gamer",
+  "video game",
+  "gamer chair",
+  "gaming chair",
+  "skill issue",
+  "loss",
+  "losing",
+  "i lost",
+  "cant win",
+  "common kasper l",
+  "winning",
+  "gg",
+  "goal",
+  "emoji",
+  "emoticon",
+  "smiley face",
+  "chad",
+  "gigachad",
+  "sigma",
+  "mewing",
+  "jawline",
+  "muscles",
+  "gym",
+  "zyzz",
+  "flexing",
+  "exercise",
+  "pull ups",
+  "abs",
+  "rickroll",
+  "rick astley",
+  "absolute cinema",
+  "cinema",
+  "es cine",
+  "music",
+  "singing",
+  "dj",
+  "headphones",
+  "microphone",
+  "accordion",
+  "drums",
+  "record player",
+  "playing music",
+  "ban",
+  "jail",
+  "no trial",
+  "discord",
+  "discord mod",
+  "discord server",
+  "voice chat",
+  "server",
+  "car",
+  "driving",
+  "steering wheel",
+  "drift",
+  "racing",
+  "space",
+  "astronaut",
+  "alien",
+  "aliens",
+  "ufo",
+  "zero gravity",
+  "phone",
+  "phone call",
+  "video call",
+  "facetime",
+  "incoming call",
+  "using phone",
+  "checking phone",
+  "computer",
+  "laptop",
+  "keyboard",
+  "typing",
+  "tablet",
+  "working hard",
+  "office",
+  "meeting",
+  "business",
+  "monday",
+  "school",
+  "studying",
+  "homework help",
+  "teacher",
+  "math",
+  "money",
+  "casino",
+  "gambling",
+  "slot machine",
+  "stocks",
+  "crypto",
+  "smoking",
+  "cigarette",
+  "cigar",
+  "old man",
+  "scary",
+  "creepy",
+  "spooky",
+  "skinwalker",
+  "jumpscare",
+  "cursed",
+  "uncanny",
+  "skeleton",
+  "skull",
+  "backrooms",
+  "disgust",
+  "vomit",
+  "cooking",
+  "baking",
+  "chef",
+  "stove",
+  "kitchen",
+  "cleaning",
+  "mop",
+  "broom",
+  "sweeping",
+  "cleaning up",
+  "petting",
+  "head pat",
+  "pat pat",
+  "belly rub",
+  "chin scratch",
+  "head rub",
+  "tongue out",
+  "licking",
+  "bleh",
+  "mlem",
+  "tongue",
+  "biting",
+  "bite",
+  "biting arm",
+  "screaming",
+  "yelling",
+  "man screaming",
+  "meowing",
+  "meow",
+  "peeking",
+  "hiding",
+  "behind you",
+  "lurking",
+  "looking around",
+  "spinning",
+  "rolling",
+  "close up",
+  "zoomed in",
+  "selfie",
+  "taking a photo",
+  "caught in 4k",
+  "fancy",
+  "elegant",
+  "tea",
+  "polite",
+  "top hat",
+  "suit",
+  "tie",
+  "fixing tie",
+  "bow tie",
+  "lock in",
+  "focus",
+  "focused",
+  "locked in",
+  "concentrating",
+  "disappointed",
+  "smh",
+  "frown",
+  "sigh",
+  "sighing",
+  "bruh",
+  "jealous",
+  "friends",
+  "fist bump",
+  "handshake",
+  "dab up",
+  "dab me up",
+  "high five",
+  "pointing",
+  "pointing at you",
+  "pointing up",
+  "red arrow",
+  "fat",
+  "chubby",
+  "round",
+  "loaf",
+  "tiny",
+  "newborn",
+  "butt",
+  "bald",
+  "shirtless",
+  "weird",
+  "strange",
+  "speech bubble",
+  "ratio",
+  "didnt ask",
+  "sorry kid cope harder",
+  "ok and",
+  "scam",
+  "hacked",
+  "fake",
+  "robbery",
+  "hostage",
+  "stealing",
+  "stealing gif",
+  "another easy steal",
+  "stealing food",
+  "glowing",
+  "flashbang",
+  "flip",
+  "backflip",
+  "upside down",
+  "useless",
+  "it is pointless",
+  "giving up",
+  "done with life",
+  "pointless",
+  "betrayal",
+  "respect",
+  "hats off",
+  "salute",
+  "yes sir",
+  "sir yes sir",
+  "deal",
+  "agreement",
+  "gold chain",
+  "stretching",
+  "sitting",
+  "standing",
+  "walking",
+  "lying down",
+  "held in hands",
+  "held in hand",
+  "held up",
+  "big eyes",
+  "head tilt",
+  "curious",
+  "dizzy",
+  "hat",
+  "beanie",
+  "costume",
+  "box",
+  "cardboard box",
+  "bed",
+  "blanket",
+  "police",
+  "swat",
+  "raid",
+  "sheriff",
+  "punishment",
+  "scolding",
+  "popcorn",
+  "eating popcorn",
+  "enjoying",
+  "attention seeker",
+  "pay attention to me",
+  "attention",
+  "your mom",
+  "ignore their argument",
+  "dead chat xd",
+  "youre",
+  "your",
+  "surrounded",
+  "many cats",
+  "grid",
+  "bucket",
+  "flood",
+  "pregnant man",
+  "pregnant",
+  "duckling",
+  "ducklings",
+  "chick",
+  "piglet",
+  "orange cat",
+  "black cat",
+  "tabby",
+  "tuxedo cat",
+  "black and white cat",
+  "capybara",
+  "hamster",
+  "mouse",
+  "rat",
+  "chinchilla",
+  "beaver",
+  "ferret",
+  "hedgehog",
+  "otter",
+  "seal",
+  "sea lion",
+  "serval",
+  "wild cat",
+  "fox",
+  "lion",
+  "tiger",
+  "wolf",
+  "horse",
+  "frog",
+  "fish",
+  "shark",
+  "pig",
+  "sheep",
+  "dolphins",
+  "snake",
+  "polar bear",
+  "bear",
+  "bears",
+  "anteater",
+  "duck",
+  "ducks",
+  "goose",
+  "chicks",
+  "bird",
+  "pigeon",
+  "pelican",
+  "penguin",
+  "yay",
+  "sniper",
+  "pew pew",
+  "speed",
+  "thrown away",
+  "watermelon",
+  "strawberry",
+  "banana",
+  "apple",
+  "pineapple",
+  "hot spring",
+  "beach",
+  "ocean",
+  "swimming",
+  "waves",
+  "night",
+  "overwatch",
+  "genji",
+  "hanzo",
+  "mei",
+  "sombra",
+  "valorant",
+  "killjoy",
+  "cs go",
+  "s1mple",
+  "voltaic",
+  "kovaaks",
+  "aim training",
+  "aim",
+  "aimbot",
+  "tf2",
+  "team fortress 2",
+  "league of legends",
+  "minecraft",
+  "steve",
+  "mario",
+  "sonic",
+  "eggman",
+  "zelda",
+  "donkey kong",
+  "cranky kong",
+  "clash royale",
+  "fortnite time",
+  "resident evil",
+  "wesker",
+  "dark souls",
+  "among us",
+  "club penguin",
+  "call of duty",
+  "black ops",
+  "warhammer",
+  "space marine",
+  "sea of thieves",
+  "garrys mod",
+  "pubg",
+  "rust",
+  "spongebob",
+  "patrick",
+  "the simpsons",
+  "homer simpson",
+  "shrek",
+  "disney",
+  "donald duck",
+  "ariel",
+  "winnie the pooh",
+  "tom and jerry",
+  "tom",
+  "jerry",
+  "scooby doo",
+  "shaggy",
+  "toy story",
+  "woody",
+  "buzz lightyear",
+  "buzz",
+  "mike wazowski",
+  "monsters inc",
+  "ratatouille",
+  "skinner",
+  "lightning mcqueen",
+  "megamind",
+  "penguins of madagascar",
+  "kowalski",
+  "minion",
+  "boss baby",
+  "breaking bad",
+  "gus fring",
+  "saul goodman",
+  "dexter",
+  "doakes",
+  "peaky blinders",
+  "tommy shelby",
+  "homelander",
+  "the boys",
+  "patrick bateman",
+  "american psycho",
+  "jarvis",
+  "iron man",
+  "thanos",
+  "harry potter",
+  "dumbledore",
+  "gandalf",
+  "wizard",
+  "i cast",
+  "spell",
+  "magic",
+  "magic trick",
+  "star wars",
+  "yoda",
+  "lego",
+  "lego batman",
+  "t-rex",
+  "dinosaur",
+  "jurassic park",
+  "parks and rec",
+  "avatar",
+  "zuko",
+  "anime",
+  "demon slayer",
+  "zenitsu",
+  "dragon ball",
+  "vegeta",
+  "piccolo",
+  "kakegurui",
+  "yumeko",
+  "powerpuff girls",
+  "mojo jojo",
+  "pingu",
+  "pepe",
+  "peepo",
+  "streamer",
+  "twitch",
+  "ishowspeed",
+  "motorcycle",
+  "kid",
+  "baby",
+  "basketball",
+  "lebron",
+  "lebron james",
+  "celtics",
+  "football",
+  "soccer",
+  "messi",
+  "cristiano ronaldo",
+  "military",
+  "soldier",
+  "soldiers",
+  "army",
+  "marine",
+  "war",
+  "tank",
+  "ww2",
+  "knight",
+  "poop",
+  "toilet",
+  "blurry",
+  "pixelated",
+  "low quality",
+  "deep fried",
+  "mascot costume",
+  "book",
+  "reading",
+  "reading letter",
+  "writing",
+  "forest",
+  "garden",
+  "bush",
+  "beard",
+  "ai",
+  "black and white",
+  "colorful",
+  "rgb",
+  "rainbow",
+  "doctor",
+  "diagnosis skill issue",
+  "paw",
+  "paws",
+  "paw up",
+  "paws up",
+  "paw beans",
+  "cage",
+  "let me out",
+  "plush",
+  "teddy bear",
+  "its so over",
+  "you cannot ragebait me",
+  "fortune cookie",
+  "parking lot",
+  "fist pump",
+  "middle finger",
+  "crash out",
+  "what the flip",
+  "live reaction",
+  "my honest reaction",
+  "didnt read lol",
+  "freaky",
+  "goofy",
+  "drooling",
+  "sushi",
+  "meat",
+  "chaos",
+  "plane crash",
+  "gangster",
+  "diva",
+  "slay",
+  "lowtiergod",
+  "an expert move",
+  "sliding",
+  "climbing",
+  "dragging",
+  "riding",
+  "boing",
+  "skateboard",
+  "stroking",
+  "boop",
+  "massage",
+  "squishing",
+  "give me your paw",
+  "la creatura",
+  "creature",
+  "mitosis",
+  "no ears",
+  "pet shark",
+  "beetle",
+  "chicken",
+  "rank",
+  "kermit",
+  "angry birds",
+  "shaolin soccer",
+  "spies in disguise",
+  "annoying orange",
+  "cars",
+  "batman",
+  "superhero",
+  "this server everyday",
+  "dont dm me",
+  "dont react me",
+  "embed failure",
+  "epic embed lose",
+  "gif war",
+  "follow the rules",
+  "discord message",
+  "discord reactions",
+  "repost",
+  "mods",
+  "bait or low iq",
+  "damn bro that's crazy",
+  "keep bullying me",
+  "chatting"
+ ],
+ "groups": [
+  {
+   "on": [
+    "*cat",
+    "*cats",
+    "*kitten",
+    "*kittens",
+    "bingus",
+    "garfield",
+    "larry"
+   ],
+   "add": [
+    "cat",
+    "kitty cat",
+    "pussycat",
+    "cat meme",
+    "funny cat",
+    "meow"
+   ]
+  },
+  {
+   "on": [
+    "dog",
+    "dogs",
+    "puppy",
+    "white dog",
+    "golden retriever",
+    "dachshund",
+    "german shepherd",
+    "shiba",
+    "borzoi"
+   ],
+   "add": [
+    "dog",
+    "puppy",
+    "doggy",
+    "pupper",
+    "woof",
+    "bark",
+    "dog meme"
+   ]
+  },
+  {
+   "on": [
+    "rabbit",
+    "rabbits",
+    "bunny"
+   ],
+   "add": [
+    "rabbit",
+    "bunny",
+    "bun",
+    "bunny rabbit"
+   ]
+  },
+  {
+   "on": [
+    "monkey",
+    "gorilla",
+    "orangutan",
+    "monke",
+    "sniper monkey"
+   ],
+   "add": [
+    "monkey",
+    "chimp",
+    "return to monke"
+   ]
+  },
+  {
+   "on": [
+    "sad",
+    "crying",
+    "sobbing",
+    "sad eyes",
+    "upset",
+    "despair",
+    "steam sad",
+    "depressed"
+   ],
+   "add": [
+    "sad",
+    "crying",
+    "depressed",
+    "depression",
+    "sobbing",
+    "feels bad",
+    "hurt",
+    "broken",
+    "miserable",
+    "im crying",
+    "rip"
+   ]
+  },
+  {
+   "on": [
+    "alone",
+    "lonely"
+   ],
+   "add": [
+    "lonely",
+    "alone",
+    "single",
+    "isolated",
+    "nobody loves me",
+    "sad"
+   ]
+  },
+  {
+   "on": [
+    "happy",
+    "smiling",
+    "smile",
+    "excited",
+    "celebrating",
+    "yippee",
+    "happy cat",
+    "steam happy"
+   ],
+   "add": [
+    "happy",
+    "smile",
+    "excited",
+    "yippee",
+    "woohoo",
+    "hooray",
+    "lets go",
+    "pleased",
+    "cheerful",
+    "delighted",
+    "im so happy"
+   ]
+  },
+  {
+   "on": [
+    "angry",
+    "mad",
+    "rage",
+    "grumpy",
+    "hissing",
+    "annoyed",
+    "aggressive",
+    "angry emoji"
+   ],
+   "add": [
+    "angry",
+    "mad",
+    "annoyed",
+    "rage",
+    "raging",
+    "hate",
+    "irritated",
+    "fuming",
+    "triggered",
+    "leave me alone"
+   ]
+  },
+  {
+   "on": [
+    "shocked",
+    "surprised",
+    "surprise",
+    "astonished",
+    "wow",
+    "omg",
+    "oh my god",
+    "holy moly",
+    "disbelief",
+    "unbelievable",
+    "horrified"
+   ],
+   "add": [
+    "shocked",
+    "surprised",
+    "shock",
+    "what the hell",
+    "oh my god",
+    "holy shit",
+    "mind blown",
+    "stunned",
+    "speechless",
+    "crazy",
+    "bro what"
+   ]
+  },
+  {
+   "on": [
+    "scared",
+    "terrified",
+    "horrified",
+    "panic",
+    "nervous",
+    "trembling",
+    "shivering"
+   ],
+   "add": [
+    "scared",
+    "terrified",
+    "frightened",
+    "spooked",
+    "fear",
+    "worried",
+    "anxious",
+    "panic",
+    "oh no",
+    "shaking"
+   ]
+  },
+  {
+   "on": [
+    "confused",
+    "huh",
+    "what",
+    "wat",
+    "guh",
+    "whar",
+    "wtf"
+   ],
+   "add": [
+    "confused",
+    "what",
+    "huh",
+    "wtf",
+    "what the hell",
+    "puzzled",
+    "questioning",
+    "eh",
+    "bro what",
+    "make it make sense",
+    "what does that mean"
+   ]
+  },
+  {
+   "on": [
+    "tired",
+    "sleepy",
+    "sleeping",
+    "yawning",
+    "good night",
+    "a mimir",
+    "bed time",
+    "time to sleep",
+    "falling asleep",
+    "zzz"
+   ],
+   "add": [
+    "good night",
+    "goodnight",
+    "sleepy",
+    "tired",
+    "asleep",
+    "sleeping",
+    "going to bed",
+    "im tired",
+    "eepy",
+    "snooze",
+    "rest",
+    "dreaming",
+    "night"
+   ]
+  },
+  {
+   "on": [
+    "love",
+    "*kiss",
+    "kissing",
+    "hug",
+    "hugging",
+    "cuddling",
+    "heart",
+    "hearts",
+    "heart hands",
+    "in love",
+    "couple",
+    "i love you",
+    "love you",
+    "smooches",
+    "heart locket",
+    "my beloved"
+   ],
+   "add": [
+    "love",
+    "i love you",
+    "ily",
+    "loving",
+    "lovely",
+    "crush",
+    "boyfriend",
+    "girlfriend",
+    "bf",
+    "gf",
+    "date",
+    "lovers"
+   ]
+  },
+  {
+   "on": [
+    "*hug",
+    "hugging",
+    "cuddling"
+   ],
+   "add": [
+    "hug",
+    "hugs",
+    "cuddle",
+    "cuddles",
+    "snuggle",
+    "embrace",
+    "comfort",
+    "come here"
+   ]
+  },
+  {
+   "on": [
+    "*kiss",
+    "kissing",
+    "smooches"
+   ],
+   "add": [
+    "kiss",
+    "kisses",
+    "smooch",
+    "mwah",
+    "muah"
+   ]
+  },
+  {
+   "on": [
+    "cute"
+   ],
+   "add": [
+    "cute",
+    "cutie",
+    "cuteness",
+    "awww",
+    "so cute",
+    "baby",
+    "soft",
+    "little guy",
+    "cutie pie"
+   ]
+  },
+  {
+   "on": [
+    "funny",
+    "silly",
+    "weird face",
+    "silly face",
+    "dumb face"
+   ],
+   "add": [
+    "funny",
+    "silly",
+    "goofy ahh",
+    "hilarious",
+    "comedy",
+    "joke",
+    "jokes",
+    "derp",
+    "silly goose"
+   ]
+  },
+  {
+   "on": [
+    "laughing",
+    "giggling",
+    "hehe",
+    "hehehe",
+    "giggle",
+    "eeheehee",
+    "evil laugh",
+    "heheheha",
+    "mwehehe",
+    "trying not to laugh"
+   ],
+   "add": [
+    "laughing",
+    "laugh",
+    "lmfao",
+    "rofl",
+    "hahaha",
+    "hehe",
+    "giggle",
+    "thats funny",
+    "cracking up",
+    "dying of laughter",
+    "im dead"
+   ]
+  },
+  {
+   "on": [
+    "smug",
+    "smirk",
+    "grin"
+   ],
+   "add": [
+    "smug",
+    "smirk",
+    "smirking",
+    "i win",
+    "heh heh",
+    "feeling myself",
+    "mischievous",
+    "sly",
+    "full of himself"
+   ]
+  },
+  {
+   "on": [
+    "judging",
+    "side eye",
+    "suspicious",
+    "sus",
+    "squinting",
+    "unimpressed"
+   ],
+   "add": [
+    "suspicious",
+    "side eye",
+    "judging",
+    "sus",
+    "judgemental",
+    "are you serious",
+    "bombastic side eye",
+    "questionable",
+    "skeptical",
+    "not impressed",
+    "hmm"
+   ]
+  },
+  {
+   "on": [
+    "staring",
+    "blank stare",
+    "thousand yard stare",
+    "staring down",
+    "looking at you"
+   ],
+   "add": [
+    "staring",
+    "stare",
+    "gaze",
+    "blank stare",
+    "i see you",
+    "looking",
+    "dead inside",
+    "awkward silence"
+   ]
+  },
+  {
+   "on": [
+    "evil",
+    "evil smile",
+    "devil",
+    "demon",
+    "menacing",
+    "evil plan",
+    "scheming"
+   ],
+   "add": [
+    "evil",
+    "villain arc",
+    "wicked",
+    "up to no good",
+    "plotting",
+    "scheming",
+    "mwahaha",
+    "sinister"
+   ]
+  },
+  {
+   "on": [
+    "threat"
+   ],
+   "add": [
+    "threat",
+    "threaten",
+    "threatening",
+    "say that again",
+    "im coming for you",
+    "dont test me"
+   ]
+  },
+  {
+   "on": [
+    "pointing gun",
+    "aiming",
+    "gun",
+    "shotgun",
+    "toy gun",
+    "shooting"
+   ],
+   "add": [
+    "gun",
+    "gunpoint",
+    "pointing gun",
+    "threaten",
+    "say that again",
+    "hands up",
+    "freeze",
+    "shoot",
+    "armed",
+    "pistol"
+   ]
+  },
+  {
+   "on": [
+    "knife",
+    "sword",
+    "hammer"
+   ],
+   "add": [
+    "stab",
+    "threaten",
+    "blade",
+    "murder"
+   ]
+  },
+  {
+   "on": [
+    "fighting",
+    "fight",
+    "punch",
+    "punching",
+    "slap",
+    "hitting",
+    "hit",
+    "attack",
+    "bonk",
+    "boxing",
+    "kung fu",
+    "martial arts",
+    "fighting stance"
+   ],
+   "add": [
+    "fight",
+    "fighting",
+    "punch",
+    "hit",
+    "slap",
+    "attack",
+    "fight me",
+    "1v1",
+    "throw hands",
+    "catch these hands",
+    "beating",
+    "smash",
+    "kick"
+   ]
+  },
+  {
+   "on": [
+    "explosion",
+    "boom",
+    "bomb",
+    "nuclear",
+    "exploding",
+    "grenade"
+   ],
+   "add": [
+    "explosion",
+    "boom",
+    "explode",
+    "exploding",
+    "bomb",
+    "nuke",
+    "blown up"
+   ]
+  },
+  {
+   "on": [
+    "fire",
+    "burning",
+    "on fire",
+    "flamethrower",
+    "blue fire",
+    "purple fire",
+    "green fire"
+   ],
+   "add": [
+    "fire",
+    "burning",
+    "flame",
+    "burn it",
+    "lit",
+    "roasted",
+    "inferno"
+   ]
+  },
+  {
+   "on": [
+    "dancing",
+    "twerk",
+    "disco",
+    "party",
+    "rave",
+    "milly rock",
+    "macarena"
+   ],
+   "add": [
+    "dancing",
+    "dance",
+    "dance party",
+    "boogie",
+    "moves",
+    "jig",
+    "celebration",
+    "get down",
+    "lets go",
+    "happy dance"
+   ]
+  },
+  {
+   "on": [
+    "vibing",
+    "cat jam",
+    "head bobbing",
+    "groove"
+   ],
+   "add": [
+    "vibing",
+    "vibe",
+    "vibes",
+    "jam",
+    "bop",
+    "bopping",
+    "this slaps",
+    "music",
+    "chill"
+   ]
+  },
+  {
+   "on": [
+    "*running",
+    "running away",
+    "chase",
+    "zoomies",
+    "fast",
+    "very fast"
+   ],
+   "add": [
+    "running",
+    "run away",
+    "fast",
+    "speedy",
+    "sprint",
+    "gotta go fast",
+    "on my way",
+    "omw",
+    "im coming",
+    "nyoom",
+    "zooming"
+   ]
+  },
+  {
+   "on": [
+    "coming at you",
+    "running at you"
+   ],
+   "add": [
+    "incoming",
+    "here i come",
+    "im coming",
+    "approaching",
+    "charging",
+    "jumpscare",
+    "closer",
+    "get over here"
+   ]
+  },
+  {
+   "on": [
+    "jumping",
+    "jump",
+    "trampoline",
+    "bouncing",
+    "bounce"
+   ],
+   "add": [
+    "jumping",
+    "jump",
+    "bounce",
+    "bouncing",
+    "hopping",
+    "jumps"
+   ]
+  },
+  {
+   "on": [
+    "falling",
+    "fail",
+    "clumsy",
+    "stumbling",
+    "trip",
+    "crash"
+   ],
+   "add": [
+    "falling",
+    "fail",
+    "failed",
+    "fell",
+    "tripped",
+    "crash",
+    "down bad",
+    "collapse",
+    "wipeout",
+    "ouch",
+    "failure"
+   ]
+  },
+  {
+   "on": [
+    "flying",
+    "plane",
+    "flight",
+    "skydiving",
+    "jumping out"
+   ],
+   "add": [
+    "flying",
+    "fly away",
+    "airplane",
+    "airport",
+    "travel",
+    "vacation",
+    "take off",
+    "wings"
+   ]
+  },
+  {
+   "on": [
+    "eating",
+    "hungry",
+    "food",
+    "munching",
+    "*eating",
+    "delicious",
+    "food bowl",
+    "kibble"
+   ],
+   "add": [
+    "eating",
+    "hungry",
+    "food",
+    "munch",
+    "munching",
+    "im hungry",
+    "feed me",
+    "tasty",
+    "yum",
+    "feast",
+    "chewing",
+    "meal time",
+    "starving"
+   ]
+  },
+  {
+   "on": [
+    "drinking",
+    "drink",
+    "soda",
+    "coke",
+    "pepsi",
+    "milk",
+    "beer",
+    "thirsty"
+   ],
+   "add": [
+    "drinking",
+    "drink",
+    "gulp",
+    "hydrate",
+    "sipping",
+    "thirsty",
+    "slurp"
+   ]
+  },
+  {
+   "on": [
+    "milk"
+   ],
+   "add": [
+    "dairy",
+    "glass of milk"
+   ]
+  },
+  {
+   "on": [
+    "burger",
+    "hamburger",
+    "pizza",
+    "hash brown",
+    "mcdonalds",
+    "fast food",
+    "potato chips",
+    "chips bag"
+   ],
+   "add": [
+    "fast food",
+    "snack",
+    "takeout",
+    "greasy",
+    "hungry"
+   ]
+  },
+  {
+   "on": [
+    "sandwich",
+    "bread",
+    "baguette",
+    "toast",
+    "bagel",
+    "cat sandwich"
+   ],
+   "add": [
+    "sandwich",
+    "bread",
+    "loaf",
+    "snack",
+    "hungry"
+   ]
+  },
+  {
+   "on": [
+    "cake",
+    "ice cream",
+    "candy",
+    "cookies",
+    "lollipop",
+    "popsicle"
+   ],
+   "add": [
+    "dessert",
+    "sweet tooth",
+    "snack",
+    "sugary",
+    "treat"
+   ]
+  },
+  {
+   "on": [
+    "bath",
+    "bathtub",
+    "bath time",
+    "shower",
+    "wet cat",
+    "foam",
+    "bubbles"
+   ],
+   "add": [
+    "bath",
+    "bathing",
+    "take a shower",
+    "shower",
+    "hygiene",
+    "washing",
+    "soaked",
+    "you stink"
+   ]
+  },
+  {
+   "on": [
+    "rain",
+    "storm",
+    "umbrella"
+   ],
+   "add": [
+    "rain",
+    "raining",
+    "storm",
+    "gloomy",
+    "melancholy"
+   ]
+  },
+  {
+   "on": [
+    "snow",
+    "winter",
+    "frozen",
+    "ice",
+    "snowman",
+    "snowball",
+    "winter hat"
+   ],
+   "add": [
+    "snow",
+    "winter",
+    "cold",
+    "its cold",
+    "freezing",
+    "brr",
+    "chilly",
+    "snowing"
+   ]
+  },
+  {
+   "on": [
+    "christmas",
+    "santa",
+    "merry christmas",
+    "christmas tree",
+    "ornament"
+   ],
+   "add": [
+    "christmas",
+    "xmas",
+    "santa",
+    "holiday season",
+    "festive",
+    "presents",
+    "december"
+   ]
+  },
+  {
+   "on": [
+    "birthday",
+    "happy birthday",
+    "party hat"
+   ],
+   "add": [
+    "happy birthday",
+    "birthday",
+    "bday",
+    "party"
+   ]
+  },
+  {
+   "on": [
+    "congratulations",
+    "congrats",
+    "congrat",
+    "applause",
+    "clapping",
+    "impressed"
+   ],
+   "add": [
+    "congratulations",
+    "congrats",
+    "gratz",
+    "applause",
+    "clap",
+    "good for you",
+    "hooray",
+    "you did it",
+    "amazing",
+    "great job"
+   ]
+  },
+  {
+   "on": [
+    "hi",
+    "hello",
+    "greeting",
+    "waving",
+    "haii",
+    "howdy",
+    "meowdy"
+   ],
+   "add": [
+    "hello",
+    "hi",
+    "hey there",
+    "hii",
+    "heyy",
+    "yo",
+    "wassup",
+    "whats up",
+    "good day",
+    "gm",
+    "greetings"
+   ]
+  },
+  {
+   "on": [
+    "bye",
+    "gone",
+    "leaving",
+    "disappearing",
+    "walking away",
+    "out",
+    "im out",
+    "vanished"
+   ],
+   "add": [
+    "goodbye",
+    "bye",
+    "bye bye",
+    "peace out",
+    "see ya",
+    "later",
+    "im out",
+    "leaving",
+    "leave",
+    "dipping",
+    "heading out",
+    "gone",
+    "disappear",
+    "farewell"
+   ]
+  },
+  {
+   "on": [
+    "no",
+    "nope",
+    "finger wag",
+    "shaking head",
+    "nuh uh",
+    "disagree",
+    "refusing"
+   ],
+   "add": [
+    "no",
+    "nope",
+    "no way",
+    "nuh uh",
+    "hell no",
+    "absolutely not",
+    "disagree",
+    "dont",
+    "stop",
+    "wrong",
+    "denied",
+    "rejected"
+   ]
+  },
+  {
+   "on": [
+    "yes",
+    "yep",
+    "nodding",
+    "agree",
+    "heck yeah",
+    "hell yeah",
+    "oh yeah",
+    "on god"
+   ],
+   "add": [
+    "yes",
+    "yep",
+    "yup",
+    "yes please",
+    "agree",
+    "agreed",
+    "absolutely",
+    "of course",
+    "nod",
+    "indeed",
+    "real",
+    "so true",
+    "based",
+    "right"
+   ]
+  },
+  {
+   "on": [
+    "please",
+    "begging",
+    "praying"
+   ],
+   "add": [
+    "please",
+    "begging",
+    "i beg you",
+    "im begging",
+    "pretty please",
+    "praying",
+    "prayer",
+    "i need it",
+    "puppy eyes"
+   ]
+  },
+  {
+   "on": [
+    "shut up",
+    "silence",
+    "shh",
+    "finger on lips"
+   ],
+   "add": [
+    "shut up",
+    "shush",
+    "shhh",
+    "silence",
+    "hush",
+    "quiet please",
+    "zip it",
+    "nobody asked",
+    "stop"
+   ]
+  },
+  {
+   "on": [
+    "yapping",
+    "talking",
+    "talking too much",
+    "ranting",
+    "rambling"
+   ],
+   "add": [
+    "yapping",
+    "yapping a lot",
+    "talking",
+    "talk",
+    "rant",
+    "wont shut up",
+    "chatterbox",
+    "lecture",
+    "conversation"
+   ]
+  },
+  {
+   "on": [
+    "thinking",
+    "think about it"
+   ],
+   "add": [
+    "thinking",
+    "thoughtful",
+    "wondering",
+    "ponder",
+    "pondering",
+    "contemplating",
+    "deep in thought"
+   ]
+  },
+  {
+   "on": [
+    "waiting"
+   ],
+   "add": [
+    "waiting",
+    "im waiting",
+    "hurry up",
+    "patient",
+    "patience",
+    "take your time",
+    "boredom",
+    "any day now"
+   ]
+  },
+  {
+   "on": [
+    "ignored",
+    "blocked",
+    "you left me on read",
+    "talking to a wall",
+    "nobody listening",
+    "block"
+   ],
+   "add": [
+    "ignored",
+    "ignoring me",
+    "blocked",
+    "no answer",
+    "answer me",
+    "seen zone",
+    "hello anyone",
+    "respond",
+    "reply to me"
+   ]
+  },
+  {
+   "on": [
+    "sorry",
+    "im sorry",
+    "apology"
+   ],
+   "add": [
+    "sorry",
+    "im sorry",
+    "apology",
+    "forgive",
+    "regret",
+    "please forgive me",
+    "guilty"
+   ]
+  },
+  {
+   "on": [
+    "crazy",
+    "insane",
+    "the voices",
+    "i am going insane",
+    "asylum",
+    "padded room",
+    "steam crazy"
+   ],
+   "add": [
+    "crazy",
+    "insane",
+    "going crazy",
+    "insanity",
+    "the voices",
+    "deranged",
+    "psychotic",
+    "losing it",
+    "tweaking",
+    "unstable"
+   ]
+  },
+  {
+   "on": [
+    "shaking"
+   ],
+   "add": [
+    "shaking",
+    "trembling",
+    "shivering",
+    "vibrating",
+    "jitters",
+    "tweaking"
+   ]
+  },
+  {
+   "on": [
+    "stressed"
+   ],
+   "add": [
+    "stressed",
+    "stressed out",
+    "panicking",
+    "frustrated",
+    "burnout",
+    "im so done"
+   ]
+  },
+  {
+   "on": [
+    "stupid",
+    "dumb",
+    "brain damage"
+   ],
+   "add": [
+    "stupid",
+    "dumb",
+    "moron",
+    "dummy",
+    "are you stupid",
+    "no thoughts",
+    "head empty",
+    "braindead",
+    "smooth brain",
+    "what an idiot"
+   ]
+  },
+  {
+   "on": [
+    "smart",
+    "nerd",
+    "erm actually"
+   ],
+   "add": [
+    "smart",
+    "nerd",
+    "nerdy",
+    "ackchyually",
+    "um actually",
+    "big brain",
+    "brainy",
+    "clever",
+    "iq",
+    "geek"
+   ]
+  },
+  {
+   "on": [
+    "cringe",
+    "awkward"
+   ],
+   "add": [
+    "cringe",
+    "cringy",
+    "awkward",
+    "secondhand embarrassment",
+    "uncomfortable",
+    "oof",
+    "ew"
+   ]
+  },
+  {
+   "on": [
+    "cool",
+    "sunglasses",
+    "swag",
+    "deal with it",
+    "awesome"
+   ],
+   "add": [
+    "cool",
+    "deal with it",
+    "shades",
+    "drip",
+    "slay",
+    "too cool",
+    "like a boss",
+    "awesome",
+    "aura"
+   ]
+  },
+  {
+   "on": [
+    "chill",
+    "relaxed",
+    "calm",
+    "chilling",
+    "cozy",
+    "chill guy"
+   ],
+   "add": [
+    "chill",
+    "relaxed",
+    "calm",
+    "chilling",
+    "lazy",
+    "laid back",
+    "zen",
+    "comfy",
+    "unbothered",
+    "lounging",
+    "vibes"
+   ]
+  },
+  {
+   "on": [
+    "shy",
+    "blushing",
+    "embarrassed",
+    "covering face"
+   ],
+   "add": [
+    "shy",
+    "embarrassed",
+    "blushing",
+    "flustered",
+    "hiding face",
+    "ashamed",
+    "oh stop it",
+    "bashful"
+   ]
+  },
+  {
+   "on": [
+    "flirting",
+    "rizz",
+    "wink",
+    "winking",
+    "seductive",
+    "rizz face"
+   ],
+   "add": [
+    "flirt",
+    "flirting",
+    "rizz",
+    "winking",
+    "hey baby",
+    "sexy",
+    "charming",
+    "how you doin",
+    "pickup line",
+    ";)"
+   ]
+  },
+  {
+   "on": [
+    "gaming",
+    "gamer",
+    "video game",
+    "gamer chair",
+    "gaming chair"
+   ],
+   "add": [
+    "gaming",
+    "gamer",
+    "video games",
+    "playing games",
+    "gameplay",
+    "pc gaming",
+    "lets play"
+   ]
+  },
+  {
+   "on": [
+    "skill issue"
+   ],
+   "add": [
+    "skill issue",
+    "skill diff",
+    "get good",
+    "trash",
+    "noob",
+    "ez",
+    "bot",
+    "cope",
+    "loser"
+   ]
+  },
+  {
+   "on": [
+    "loss",
+    "losing",
+    "i lost",
+    "cant win",
+    "common kasper l"
+   ],
+   "add": [
+    "loss",
+    "lost",
+    "loser",
+    "l",
+    "fail",
+    "defeated",
+    "unlucky",
+    "its over"
+   ]
+  },
+  {
+   "on": [
+    "winning",
+    "gg",
+    "goal"
+   ],
+   "add": [
+    "winning",
+    "winner",
+    "gg",
+    "good game",
+    "ez",
+    "champion",
+    "we won",
+    "lets go"
+   ]
+  },
+  {
+   "on": [
+    "emoji",
+    "emoticon",
+    "smiley face"
+   ],
+   "add": [
+    "emoji",
+    "discord emoji",
+    "smiley"
+   ]
+  },
+  {
+   "on": [
+    "chad",
+    "gigachad",
+    "sigma"
+   ],
+   "add": [
+    "chad",
+    "gigachad",
+    "sigma male",
+    "giga",
+    "alpha male",
+    "real man",
+    "aura",
+    "lone wolf",
+    "grindset"
+   ]
+  },
+  {
+   "on": [
+    "mewing",
+    "jawline"
+   ],
+   "add": [
+    "mewing",
+    "mew",
+    "jawline",
+    "cant talk im mewing",
+    "mogging",
+    "looksmax",
+    "jaw"
+   ]
+  },
+  {
+   "on": [
+    "muscles",
+    "gym",
+    "zyzz",
+    "flexing",
+    "exercise",
+    "pull ups",
+    "abs"
+   ],
+   "add": [
+    "gym",
+    "gym bro",
+    "muscle",
+    "flex",
+    "lifting",
+    "jacked",
+    "buff",
+    "swole",
+    "training",
+    "bodybuilding"
+   ]
+  },
+  {
+   "on": [
+    "rickroll",
+    "rick astley"
+   ],
+   "add": [
+    "rickrolled",
+    "rick roll",
+    "never gonna give you up",
+    "80s song",
+    "gotcha"
+   ]
+  },
+  {
+   "on": [
+    "absolute cinema",
+    "cinema",
+    "es cine"
+   ],
+   "add": [
+    "absolute cinema",
+    "cinema",
+    "peak cinema",
+    "peak fiction",
+    "film",
+    "perfection",
+    "its cinema"
+   ]
+  },
+  {
+   "on": [
+    "music",
+    "singing",
+    "dj",
+    "headphones",
+    "microphone",
+    "accordion",
+    "drums",
+    "record player",
+    "playing music"
+   ],
+   "add": [
+    "music",
+    "sing",
+    "singing",
+    "tune",
+    "melody",
+    "concert",
+    "playlist",
+    "banger",
+    "audio",
+    "performance"
+   ]
+  },
+  {
+   "on": [
+    "ban",
+    "jail",
+    "no trial"
+   ],
+   "add": [
+    "ban",
+    "get banned",
+    "banned",
+    "jail",
+    "locked up",
+    "prison",
+    "moderator abuse",
+    "kicked",
+    "go to jail"
+   ]
+  },
+  {
+   "on": [
+    "discord",
+    "discord mod",
+    "discord server",
+    "voice chat",
+    "server"
+   ],
+   "add": [
+    "discord",
+    "discord mod",
+    "server",
+    "general chat",
+    "admin",
+    "members",
+    "voice call",
+    "vc"
+   ]
+  },
+  {
+   "on": [
+    "car",
+    "driving",
+    "steering wheel",
+    "drift",
+    "racing"
+   ],
+   "add": [
+    "car",
+    "driving",
+    "drive",
+    "vroom",
+    "speeding",
+    "on my way",
+    "road",
+    "wheels"
+   ]
+  },
+  {
+   "on": [
+    "space",
+    "astronaut",
+    "alien",
+    "aliens",
+    "ufo",
+    "zero gravity"
+   ],
+   "add": [
+    "space",
+    "outer space",
+    "cosmos",
+    "planet",
+    "extraterrestrial",
+    "rocket"
+   ]
+  },
+  {
+   "on": [
+    "phone",
+    "phone call",
+    "video call",
+    "facetime",
+    "incoming call",
+    "using phone",
+    "checking phone"
+   ],
+   "add": [
+    "phone",
+    "phone call",
+    "calling",
+    "answer the phone",
+    "ring ring",
+    "cellphone",
+    "scrolling",
+    "text me",
+    "notification"
+   ]
+  },
+  {
+   "on": [
+    "computer",
+    "laptop",
+    "keyboard",
+    "typing",
+    "tablet"
+   ],
+   "add": [
+    "computer",
+    "keyboard",
+    "typing",
+    "pc setup",
+    "desktop",
+    "writing a message",
+    "essay",
+    "chatting"
+   ]
+  },
+  {
+   "on": [
+    "working hard",
+    "office",
+    "meeting",
+    "business",
+    "monday"
+   ],
+   "add": [
+    "working",
+    "office",
+    "job",
+    "boss",
+    "9 to 5",
+    "deadline",
+    "meeting",
+    "corporate",
+    "grind"
+   ]
+  },
+  {
+   "on": [
+    "school",
+    "studying",
+    "homework help",
+    "teacher",
+    "math"
+   ],
+   "add": [
+    "school",
+    "homework",
+    "studying",
+    "lesson",
+    "college",
+    "university",
+    "education",
+    "test"
+   ]
+  },
+  {
+   "on": [
+    "money",
+    "casino",
+    "gambling",
+    "slot machine",
+    "stocks",
+    "crypto"
+   ],
+   "add": [
+    "money",
+    "gambling",
+    "gamble",
+    "broke",
+    "jackpot",
+    "rich",
+    "investing",
+    "lets go gambling",
+    "millionaire"
+   ]
+  },
+  {
+   "on": [
+    "smoking",
+    "*cigarette",
+    "cigar"
+   ],
+   "add": [
+    "smoking",
+    "smoke break",
+    "ciggy",
+    "lighter",
+    "nicotine",
+    "puff",
+    "addicted"
+   ]
+  },
+  {
+   "on": [
+    "old man"
+   ],
+   "add": [
+    "old",
+    "boomer",
+    "unc",
+    "grandfather",
+    "senior"
+   ]
+  },
+  {
+   "on": [
+    "scary",
+    "creepy",
+    "spooky",
+    "skinwalker",
+    "jumpscare",
+    "cursed",
+    "uncanny",
+    "skeleton",
+    "skull",
+    "backrooms"
+   ],
+   "add": [
+    "scary",
+    "creepy",
+    "spooky",
+    "jumpscare",
+    "cursed image",
+    "haunted",
+    "ghost",
+    "horror movie",
+    "disturbing",
+    "unsettling"
+   ]
+  },
+  {
+   "on": [
+    "disgust",
+    "vomit"
+   ],
+   "add": [
+    "disgusting",
+    "eww",
+    "yuck",
+    "nasty",
+    "throw up",
+    "puke"
+   ]
+  },
+  {
+   "on": [
+    "cooking",
+    "baking",
+    "chef",
+    "stove",
+    "kitchen"
+   ],
+   "add": [
+    "cooking",
+    "let him cook",
+    "chef",
+    "kitchen",
+    "meal prep",
+    "making food",
+    "cooked",
+    "we are cooked"
+   ]
+  },
+  {
+   "on": [
+    "cleaning",
+    "mop",
+    "broom",
+    "sweeping",
+    "cleaning up"
+   ],
+   "add": [
+    "cleaning",
+    "clean up",
+    "janitor",
+    "maid",
+    "tidy",
+    "wash",
+    "mess"
+   ]
+  },
+  {
+   "on": [
+    "*petting",
+    "head pat",
+    "pat pat",
+    "belly rub",
+    "chin scratch",
+    "head rub"
+   ],
+   "add": [
+    "petting",
+    "pets",
+    "pat pat",
+    "headpats",
+    "good job",
+    "there there",
+    "stroking",
+    "scratches",
+    "good boy"
+   ]
+  },
+  {
+   "on": [
+    "tongue out",
+    "licking",
+    "bleh",
+    "mlem",
+    "tongue"
+   ],
+   "add": [
+    "tongue out",
+    "licking",
+    "lick",
+    "bleh",
+    "blehh",
+    ":p",
+    "silly face",
+    "tongue"
+   ]
+  },
+  {
+   "on": [
+    "biting",
+    "bite",
+    "biting arm"
+   ],
+   "add": [
+    "bite",
+    "biting",
+    "chewing",
+    "nibble",
+    "teeth",
+    "ouch"
+   ]
+  },
+  {
+   "on": [
+    "screaming",
+    "yelling",
+    "man screaming"
+   ],
+   "add": [
+    "screaming",
+    "scream",
+    "yelling",
+    "yell",
+    "shouting",
+    "ahhh",
+    "aaaa",
+    "loud noises",
+    "stop",
+    "screech"
+   ]
+  },
+  {
+   "on": [
+    "meowing",
+    "meow"
+   ],
+   "add": [
+    "meowing",
+    "meow meow",
+    "cat noises",
+    "mrow",
+    "loud"
+   ]
+  },
+  {
+   "on": [
+    "peeking",
+    "hiding",
+    "behind you",
+    "lurking"
+   ],
+   "add": [
+    "peeking",
+    "hiding",
+    "hide and seek",
+    "lurking",
+    "spying",
+    "stalking",
+    "sneaking",
+    "im watching you",
+    "creeping",
+    "peekaboo"
+   ]
+  },
+  {
+   "on": [
+    "looking around"
+   ],
+   "add": [
+    "looking around",
+    "where is everyone",
+    "where am i",
+    "searching"
+   ]
+  },
+  {
+   "on": [
+    "spinning",
+    "rolling"
+   ],
+   "add": [
+    "spinning",
+    "spin",
+    "rotating",
+    "you spin me right round",
+    "dizzy",
+    "twirl"
+   ]
+  },
+  {
+   "on": [
+    "close up",
+    "zoomed in"
+   ],
+   "add": [
+    "close up",
+    "closeup",
+    "zoomed in",
+    "in your face",
+    "big face",
+    "personal space"
+   ]
+  },
+  {
+   "on": [
+    "selfie",
+    "taking a photo",
+    "caught in 4k"
+   ],
+   "add": [
+    "selfie",
+    "photo",
+    "picture",
+    "caught in 4k",
+    "screenshot",
+    "cheese"
+   ]
+  },
+  {
+   "on": [
+    "fancy",
+    "elegant",
+    "tea",
+    "polite",
+    "top hat"
+   ],
+   "add": [
+    "fancy",
+    "elegant",
+    "sophisticated",
+    "posh",
+    "sir",
+    "indeed",
+    "british",
+    "high class",
+    "quite"
+   ]
+  },
+  {
+   "on": [
+    "suit",
+    "tie",
+    "fixing tie",
+    "bow tie"
+   ],
+   "add": [
+    "suit",
+    "well dressed",
+    "business",
+    "gentleman",
+    "dapper"
+   ]
+  },
+  {
+   "on": [
+    "lock in",
+    "focus",
+    "focused",
+    "locked in",
+    "concentrating"
+   ],
+   "add": [
+    "lock in",
+    "locked in",
+    "focus",
+    "focused",
+    "locking in",
+    "motivation",
+    "concentrate",
+    "you got this",
+    "discipline",
+    "pay attention"
+   ]
+  },
+  {
+   "on": [
+    "disappointed",
+    "smh",
+    "frown",
+    "sigh",
+    "sighing"
+   ],
+   "add": [
+    "disappointed",
+    "disappointing",
+    "smh",
+    "shaking my head",
+    "sigh",
+    "not again",
+    "why",
+    "seriously",
+    "let me down",
+    "sad"
+   ]
+  },
+  {
+   "on": [
+    "bruh"
+   ],
+   "add": [
+    "bruh",
+    "bruh moment",
+    "really",
+    "dude",
+    "come on man"
+   ]
+  },
+  {
+   "on": [
+    "jealous"
+   ],
+   "add": [
+    "jealous",
+    "envious",
+    "jealousy",
+    "hey",
+    "pay attention to me",
+    "what about me"
+   ]
+  },
+  {
+   "on": [
+    "friends",
+    "fist bump",
+    "handshake",
+    "dab up",
+    "dab me up",
+    "high five"
+   ],
+   "add": [
+    "friends",
+    "best friends",
+    "bestie",
+    "homie",
+    "homies",
+    "bros",
+    "dap",
+    "dap me up",
+    "respect",
+    "my man",
+    "besties"
+   ]
+  },
+  {
+   "on": [
+    "pointing",
+    "pointing at you",
+    "pointing up",
+    "red arrow"
+   ],
+   "add": [
+    "pointing",
+    "this",
+    "this one",
+    "look",
+    "you",
+    "its you",
+    "that guy",
+    "this guy",
+    "look at him"
+   ]
+  },
+  {
+   "on": [
+    "fat",
+    "chubby",
+    "round",
+    "loaf"
+   ],
+   "add": [
+    "fat",
+    "chonk",
+    "chonker",
+    "big boy",
+    "oh lawd he comin",
+    "thicc",
+    "overweight",
+    "chunky",
+    "fatass",
+    "absolute unit"
+   ]
+  },
+  {
+   "on": [
+    "tiny",
+    "small",
+    "newborn"
+   ],
+   "add": [
+    "tiny",
+    "small",
+    "smol",
+    "baby",
+    "itty bitty",
+    "little guy",
+    "so small",
+    "miniature"
+   ]
+  },
+  {
+   "on": [
+    "butt",
+    "twerk"
+   ],
+   "add": [
+    "butt",
+    "twerk",
+    "twerking",
+    "booty",
+    "cake",
+    "dump truck",
+    "shake that ass"
+   ]
+  },
+  {
+   "on": [
+    "bald"
+   ],
+   "add": [
+    "bald",
+    "baldie",
+    "balding",
+    "hairless",
+    "no hair",
+    "bald guy"
+   ]
+  },
+  {
+   "on": [
+    "shirtless"
+   ],
+   "add": [
+    "shirtless",
+    "half naked",
+    "topless",
+    "no shirt"
+   ]
+  },
+  {
+   "on": [
+    "weird",
+    "strange"
+   ],
+   "add": [
+    "weird",
+    "weirdo",
+    "strange",
+    "odd",
+    "what is that",
+    "cursed",
+    "random"
+   ]
+  },
+  {
+   "on": [
+    "speech bubble"
+   ],
+   "add": [
+    "speech bubble",
+    "speech bubble meme",
+    "youre him",
+    "said by",
+    "quote"
+   ]
+  },
+  {
+   "on": [
+    "ratio",
+    "l ratio touch grass cope mald didnt ask",
+    "didnt ask",
+    "sorry kid cope harder",
+    "ok and"
+   ],
+   "add": [
+    "ratio",
+    "l",
+    "dont care",
+    "didnt ask",
+    "who asked",
+    "cope harder",
+    "mad",
+    "cry about it",
+    "stay mad",
+    "skill issue"
+   ]
+  },
+  {
+   "on": [
+    "scam",
+    "hacked",
+    "fake"
+   ],
+   "add": [
+    "scam",
+    "scammer",
+    "hacked",
+    "fake",
+    "liar",
+    "lies",
+    "cap",
+    "dont click",
+    "bot"
+   ]
+  },
+  {
+   "on": [
+    "robbery",
+    "hostage",
+    "stealing",
+    "stealing gif",
+    "another easy steal",
+    "stealing food"
+   ],
+   "add": [
+    "stealing",
+    "stolen",
+    "steal",
+    "theft",
+    "yoink",
+    "mine",
+    "thief",
+    "robbing",
+    "give it back"
+   ]
+  },
+  {
+   "on": [
+    "glowing",
+    "bright",
+    "flash",
+    "flashbang"
+   ],
+   "add": [
+    "bright",
+    "glowing",
+    "flashbang",
+    "my eyes",
+    "light mode",
+    "blinding",
+    "shiny",
+    "ascending"
+   ]
+  },
+  {
+   "on": [
+    "flip",
+    "backflip"
+   ],
+   "add": [
+    "flip",
+    "backflip",
+    "do a flip",
+    "flipping",
+    "tricks",
+    "acrobat"
+   ]
+  },
+  {
+   "on": [
+    "upside down"
+   ],
+   "add": [
+    "flipped",
+    "inverted",
+    "hanging"
+   ]
+  },
+  {
+   "on": [
+    "useless",
+    "it is pointless",
+    "giving up",
+    "done with life",
+    "pointless"
+   ],
+   "add": [
+    "pointless",
+    "useless",
+    "give up",
+    "giving up",
+    "im done",
+    "whats the point",
+    "hopeless",
+    "no point",
+    "waste of time"
+   ]
+  },
+  {
+   "on": [
+    "betrayal"
+   ],
+   "add": [
+    "betrayal",
+    "betrayed",
+    "backstab",
+    "how could you",
+    "liar"
+   ]
+  },
+  {
+   "on": [
+    "respect",
+    "hats off",
+    "salute",
+    "yes sir",
+    "sir yes sir"
+   ],
+   "add": [
+    "respect",
+    "salute",
+    "yes sir",
+    "sir",
+    "honor",
+    "o7",
+    "at your service",
+    "reporting for duty",
+    "roger"
+   ]
+  },
+  {
+   "on": [
+    "handshake",
+    "deal",
+    "agreement"
+   ],
+   "add": [
+    "handshake",
+    "shake hands",
+    "deal",
+    "we have a deal",
+    "pleasure doing business",
+    "partnership",
+    "agreed"
+   ]
+  },
+  {
+   "on": [
+    "money",
+    "king",
+    "gold chain"
+   ],
+   "add": [
+    "rich",
+    "king",
+    "royalty"
+   ]
+  },
+  {
+   "on": [
+    "stretching"
+   ],
+   "add": [
+    "stretch",
+    "waking up",
+    "good morning",
+    "morning",
+    "wake up"
+   ]
+  },
+  {
+   "on": [
+    "sitting"
+   ],
+   "add": [
+    "sit",
+    "seated",
+    "waiting",
+    "sat down"
+   ]
+  },
+  {
+   "on": [
+    "standing"
+   ],
+   "add": [
+    "stand",
+    "stands up",
+    "two legs",
+    "upright"
+   ]
+  },
+  {
+   "on": [
+    "walking"
+   ],
+   "add": [
+    "walk",
+    "stroll",
+    "strut",
+    "walking in",
+    "coming over"
+   ]
+  },
+  {
+   "on": [
+    "lying down"
+   ],
+   "add": [
+    "laying down",
+    "lay down",
+    "resting",
+    "lazy",
+    "flop"
+   ]
+  },
+  {
+   "on": [
+    "held in hands",
+    "held in hand",
+    "held up"
+   ],
+   "add": [
+    "picked up",
+    "carry",
+    "hold",
+    "holding",
+    "smol"
+   ]
+  },
+  {
+   "on": [
+    "big eyes"
+   ],
+   "add": [
+    "wide eyes",
+    "cute eyes",
+    "puppy eyes",
+    "begging eyes",
+    "pupils"
+   ]
+  },
+  {
+   "on": [
+    "head tilt",
+    "curious"
+   ],
+   "add": [
+    "curious",
+    "huh",
+    "whats that",
+    "interesting",
+    "tell me more",
+    "head tilt",
+    "what is it"
+   ]
+  },
+  {
+   "on": [
+    "dizzy"
+   ],
+   "add": [
+    "dizzy",
+    "confused",
+    "drunk",
+    "seeing stars",
+    "knocked out"
+   ]
+  },
+  {
+   "on": [
+    "hat",
+    "*hat",
+    "beanie",
+    "costume"
+   ],
+   "add": [
+    "hat",
+    "cap",
+    "costume",
+    "dressed up",
+    "outfit",
+    "drip"
+   ]
+  },
+  {
+   "on": [
+    "box",
+    "cardboard box"
+   ],
+   "add": [
+    "box",
+    "boxed",
+    "if i fits i sits",
+    "delivery"
+   ]
+  },
+  {
+   "on": [
+    "window",
+    "door"
+   ],
+   "add": [
+    "let me in",
+    "let me out",
+    "knock knock",
+    "open the door"
+   ]
+  },
+  {
+   "on": [
+    "bed",
+    "blanket"
+   ],
+   "add": [
+    "bed",
+    "blanket",
+    "cozy",
+    "comfy",
+    "warm",
+    "bedtime",
+    "snug"
+   ]
+  },
+  {
+   "on": [
+    "police",
+    "swat",
+    "raid",
+    "sheriff"
+   ],
+   "add": [
+    "police",
+    "cops",
+    "fbi",
+    "busted",
+    "youre under arrest",
+    "open up",
+    "911"
+   ]
+  },
+  {
+   "on": [
+    "punishment",
+    "scolding"
+   ],
+   "add": [
+    "punished",
+    "in trouble",
+    "bad boy",
+    "bad",
+    "behave"
+   ]
+  },
+  {
+   "on": [
+    "*watching",
+    "popcorn",
+    "eating popcorn",
+    "enjoying"
+   ],
+   "add": [
+    "popcorn",
+    "watching",
+    "this is gonna be good",
+    "drama",
+    "entertained",
+    "spectating",
+    "interesting"
+   ]
+  },
+  {
+   "on": [
+    "attention seeker",
+    "this person is seeking attention",
+    "pay attention to me",
+    "attention"
+   ],
+   "add": [
+    "attention",
+    "attention seeking",
+    "notice me",
+    "look at me",
+    "ignore"
+   ]
+  },
+  {
+   "on": [
+    "your mom",
+    "great argument however your mother"
+   ],
+   "add": [
+    "your mom",
+    "yo mama",
+    "mom joke",
+    "ur mom",
+    "insult"
+   ]
+  },
+  {
+   "on": [
+    "compelling argument however it happens that i have a higher rank role",
+    "ignore their argument"
+   ],
+   "add": [
+    "argument",
+    "debate",
+    "i dont care",
+    "dont care",
+    "mod abuse"
+   ]
+  },
+  {
+   "on": [
+    "waiting for the chat to revive",
+    "dead chat xd"
+   ],
+   "add": [
+    "dead chat",
+    "revive chat",
+    "chat is dead",
+    "wake up",
+    "inactive",
+    "hello anyone"
+   ]
+  },
+  {
+   "on": [
+    "youre",
+    "your"
+   ],
+   "add": [
+    "youre",
+    "your",
+    "grammar",
+    "spelling",
+    "correcting"
+   ]
+  },
+  {
+   "on": [
+    "surrounded",
+    "many cats",
+    "grid"
+   ],
+   "add": [
+    "army",
+    "crowd",
+    "so many",
+    "everywhere",
+    "group"
+   ]
+  },
+  {
+   "on": [
+    "useless",
+    "bucket",
+    "flood"
+   ],
+   "add": [
+    "futile",
+    "helpless"
+   ]
+  },
+  {
+   "on": [
+    "pregnant man",
+    "pregnant"
+   ],
+   "add": [
+    "pregnant",
+    "mpreg",
+    "pregnant man emoji"
+   ]
+  },
+  {
+   "on": [
+    "*cat",
+    "*cats",
+    "*kitten",
+    "*kittens",
+    "bingus",
+    "garfield",
+    "larry"
+   ],
+   "add": [
+    "kitty",
+    "feline",
+    "pet",
+    "animal",
+    "michi",
+    "minino",
+    "felino",
+    "mascota"
+   ]
+  },
+  {
+   "on": [
+    "kitten",
+    "kittens",
+    "puppy",
+    "duckling",
+    "ducklings",
+    "chick",
+    "piglet"
+   ],
+   "add": [
+    "baby animal",
+    "little one",
+    "bebe",
+    "cachorro",
+    "animalito"
+   ]
+  },
+  {
+   "on": [
+    "orange cat"
+   ],
+   "add": [
+    "ginger cat",
+    "one brain cell",
+    "gato pelirrojo",
+    "una neurona"
+   ]
+  },
+  {
+   "on": [
+    "black cat"
+   ],
+   "add": [
+    "void",
+    "shadow",
+    "sombra"
+   ]
+  },
+  {
+   "on": [
+    "tabby"
+   ],
+   "add": [
+    "striped",
+    "rayado"
+   ]
+  },
+  {
+   "on": [
+    "tuxedo cat",
+    "black and white cat"
+   ],
+   "add": [
+    "cow cat",
+    "gato vaca"
+   ]
+  },
+  {
+   "on": [
+    "dog",
+    "dogs",
+    "puppy",
+    "white dog",
+    "golden retriever",
+    "dachshund",
+    "german shepherd",
+    "shiba",
+    "borzoi"
+   ],
+   "add": [
+    "doggo",
+    "pup",
+    "canine",
+    "good boy",
+    "pet",
+    "animal",
+    "perrito",
+    "canino",
+    "mascota"
+   ]
+  },
+  {
+   "on": [
+    "rabbit",
+    "rabbits",
+    "bunny"
+   ],
+   "add": [
+    "bnuuy",
+    "hare",
+    "pet",
+    "animal",
+    "conejito",
+    "mascota"
+   ]
+  },
+  {
+   "on": [
+    "capybara"
+   ],
+   "add": [
+    "capy",
+    "rodent",
+    "animal",
+    "roedor",
+    "chill animal",
+    "carpi"
+   ]
+  },
+  {
+   "on": [
+    "hamster",
+    "mouse",
+    "rat",
+    "chinchilla",
+    "beaver"
+   ],
+   "add": [
+    "rodent",
+    "small animal",
+    "roedor",
+    "animalito"
+   ]
+  },
+  {
+   "on": [
+    "ferret",
+    "hedgehog",
+    "otter",
+    "seal",
+    "sea lion",
+    "serval",
+    "wild cat",
+    "fox",
+    "lion",
+    "tiger",
+    "wolf",
+    "horse",
+    "frog",
+    "*fish",
+    "*shark",
+    "pig",
+    "piglet",
+    "sheep",
+    "dolphins",
+    "snake",
+    "polar bear",
+    "bear",
+    "bears",
+    "anteater"
+   ],
+   "add": [
+    "animal",
+    "nature",
+    "animales",
+    "naturaleza"
+   ]
+  },
+  {
+   "on": [
+    "otter",
+    "seal",
+    "sea lion",
+    "dolphins",
+    "shark"
+   ],
+   "add": [
+    "sea animal",
+    "animal marino"
+   ]
+  },
+  {
+   "on": [
+    "duck",
+    "ducks",
+    "duckling",
+    "ducklings",
+    "goose",
+    "chick",
+    "chicks",
+    "bird",
+    "pigeon",
+    "pelican",
+    "penguin"
+   ],
+   "add": [
+    "birds",
+    "animal",
+    "ave",
+    "pajaro",
+    "quack"
+   ]
+  },
+  {
+   "on": [
+    "monkey",
+    "gorilla",
+    "orangutan",
+    "monke",
+    "sniper monkey"
+   ],
+   "add": [
+    "monke",
+    "ape",
+    "primate",
+    "animal",
+    "simio",
+    "chimpance"
+   ]
+  },
+  {
+   "on": [
+    "sad",
+    "crying",
+    "sobbing",
+    "sad eyes",
+    "upset",
+    "despair",
+    "steam sad",
+    "depressed"
+   ],
+   "add": [
+    "unhappy",
+    "sadness",
+    "cry",
+    "tears",
+    "heartbroken",
+    "pain",
+    "feeling down",
+    "tristeza",
+    "llorar",
+    "lagrimas",
+    "pena",
+    "dolor",
+    "bajon"
+   ]
+  },
+  {
+   "on": [
+    "alone",
+    "lonely"
+   ],
+   "add": [
+    "loneliness",
+    "forever alone",
+    "by myself",
+    "no friends",
+    "soledad",
+    "solito",
+    "sin amigos"
+   ]
+  },
+  {
+   "on": [
+    "happy",
+    "smiling",
+    "smile",
+    "excited",
+    "celebrating",
+    "yippee",
+    "happy cat",
+    "steam happy",
+    "yay"
+   ],
+   "add": [
+    "joy",
+    "happiness",
+    "glad",
+    "yay",
+    "good mood",
+    "good news",
+    "felicidad",
+    "alegre",
+    "contento",
+    "alegria",
+    "buen humor"
+   ]
+  },
+  {
+   "on": [
+    "angry",
+    "mad",
+    "rage",
+    "grumpy",
+    "hissing",
+    "annoyed",
+    "aggressive",
+    "angry emoji"
+   ],
+   "add": [
+    "anger",
+    "furious",
+    "pissed off",
+    "grr",
+    "bad mood",
+    "enojo",
+    "bronca",
+    "furioso",
+    "rabia",
+    "mal humor"
+   ]
+  },
+  {
+   "on": [
+    "shocked",
+    "surprised",
+    "surprise",
+    "astonished",
+    "wow",
+    "omg",
+    "oh my god",
+    "holy moly",
+    "disbelief",
+    "unbelievable"
+   ],
+   "add": [
+    "wow",
+    "omg",
+    "no way",
+    "gasp",
+    "jaw drop",
+    "asombro",
+    "no puede ser",
+    "sorpresa",
+    "increible",
+    "guau"
+   ]
+  },
+  {
+   "on": [
+    "scared",
+    "terrified",
+    "horrified",
+    "panic",
+    "nervous",
+    "trembling",
+    "shivering"
+   ],
+   "add": [
+    "fear",
+    "afraid",
+    "help",
+    "anxiety",
+    "panico",
+    "asustar",
+    "susto",
+    "ayuda",
+    "ansiedad"
+   ]
+  },
+  {
+   "on": [
+    "confused",
+    "huh",
+    "what",
+    "wat",
+    "guh",
+    "whar",
+    "wtf"
+   ],
+   "add": [
+    "confusion",
+    "question",
+    "i dont get it",
+    "i dont understand",
+    "excuse me",
+    "no entiendo",
+    "pregunta",
+    "confundir",
+    "como asi"
+   ]
+  },
+  {
+   "on": [
+    "tired",
+    "sleepy",
+    "sleeping",
+    "yawning",
+    "good night",
+    "a mimir",
+    "bed time",
+    "time to sleep",
+    "falling asleep",
+    "zzz"
+   ],
+   "add": [
+    "sleep",
+    "nap",
+    "gn",
+    "bedtime",
+    "exhausted",
+    "zzz",
+    "night night",
+    "sueño",
+    "siesta",
+    "buenas noches",
+    "a dormir",
+    "agotado",
+    "a mimir"
+   ]
+  },
+  {
+   "on": [
+    "bed"
+   ],
+   "add": [
+    "bedroom",
+    "lay in bed",
+    "dormitorio",
+    "habitacion"
+   ]
+  },
+  {
+   "on": [
+    "love",
+    "*kiss",
+    "kissing",
+    "hug",
+    "hugging",
+    "cuddling",
+    "heart",
+    "hearts",
+    "heart hands",
+    "in love",
+    "couple",
+    "i love you",
+    "love you",
+    "smooches",
+    "heart locket",
+    "my beloved"
+   ],
+   "add": [
+    "affection",
+    "romance",
+    "ily",
+    "relationship",
+    "sweet",
+    "te quiero",
+    "te amo",
+    "cariño",
+    "afecto",
+    "amoroso",
+    "romantico"
+   ]
+  },
+  {
+   "on": [
+    "cute"
+   ],
+   "add": [
+    "adorable",
+    "aww",
+    "sweet",
+    "wholesome",
+    "precious",
+    "uwu",
+    "dulce",
+    "precioso",
+    "ternura",
+    "bonito"
+   ]
+  },
+  {
+   "on": [
+    "funny",
+    "silly",
+    "weird face",
+    "silly face",
+    "dumb face"
+   ],
+   "add": [
+    "lol",
+    "goofy",
+    "haha",
+    "meme",
+    "divertido",
+    "jaja",
+    "chistoso",
+    "payaso"
+   ]
+  },
+  {
+   "on": [
+    "laughing",
+    "giggling",
+    "hehe",
+    "hehehe",
+    "giggle",
+    "eeheehee",
+    "evil laugh",
+    "heheheha",
+    "mwehehe",
+    "trying not to laugh"
+   ],
+   "add": [
+    "lol",
+    "lmao",
+    "haha",
+    "laugh",
+    "jaja",
+    "risas",
+    "carcajada",
+    "me muero de risa"
+   ]
+  },
+  {
+   "on": [
+    "smug",
+    "smirk",
+    "grin"
+   ],
+   "add": [
+    "confident",
+    "sassy",
+    "cocky",
+    "proud",
+    "heh",
+    "told you so",
+    "orgulloso",
+    "confiado",
+    "presumido",
+    "te lo dije"
+   ]
+  },
+  {
+   "on": [
+    "judging",
+    "side eye",
+    "suspicious",
+    "sus",
+    "squinting",
+    "unimpressed"
+   ],
+   "add": [
+    "doubt",
+    "hmm",
+    "really",
+    "seriously",
+    "sus",
+    "not buying it",
+    "duda",
+    "sospecha",
+    "en serio",
+    "desconfiado",
+    "no te creo"
+   ]
+  },
+  {
+   "on": [
+    "staring",
+    "blank stare",
+    "thousand yard stare",
+    "staring down",
+    "looking at you"
+   ],
+   "add": [
+    "stare",
+    "look",
+    "watching",
+    "eyes",
+    "mirada",
+    "ojos",
+    "observar"
+   ]
+  },
+  {
+   "on": [
+    "evil",
+    "evil smile",
+    "devil",
+    "demon",
+    "menacing",
+    "evil plan",
+    "scheming"
+   ],
+   "add": [
+    "villain",
+    "sinister",
+    "plotting",
+    "bad",
+    "villano",
+    "maldad",
+    "maligno",
+    "siniestro"
+   ]
+  },
+  {
+   "on": [
+    "threat"
+   ],
+   "add": [
+    "danger",
+    "warning",
+    "dont you dare",
+    "careful",
+    "peligro",
+    "advertencia",
+    "cuidado"
+   ]
+  },
+  {
+   "on": [
+    "gun",
+    "shotgun",
+    "sniper",
+    "pointing gun",
+    "aiming",
+    "shooting",
+    "pew pew"
+   ],
+   "add": [
+    "weapon",
+    "firearm",
+    "shoot",
+    "bang",
+    "bullet",
+    "disparar",
+    "tiro",
+    "bala",
+    "arma"
+   ]
+  },
+  {
+   "on": [
+    "knife",
+    "sword",
+    "hammer"
+   ],
+   "add": [
+    "weapon",
+    "arma"
+   ]
+  },
+  {
+   "on": [
+    "fighting",
+    "fight",
+    "punch",
+    "punching",
+    "slap",
+    "hitting",
+    "hit",
+    "attack",
+    "bonk",
+    "boxing",
+    "kung fu",
+    "martial arts",
+    "fighting stance"
+   ],
+   "add": [
+    "violence",
+    "beat up",
+    "smack",
+    "battle",
+    "combat",
+    "golpear",
+    "pegar",
+    "pelear",
+    "violencia",
+    "combate",
+    "batalla"
+   ]
+  },
+  {
+   "on": [
+    "explosion",
+    "boom",
+    "bomb",
+    "nuclear",
+    "exploding",
+    "grenade"
+   ],
+   "add": [
+    "explode",
+    "blow up",
+    "kaboom",
+    "blast",
+    "mind blown",
+    "estallar",
+    "explotar",
+    "bum",
+    "reventar"
+   ]
+  },
+  {
+   "on": [
+    "fire",
+    "burning",
+    "on fire",
+    "flamethrower",
+    "blue fire",
+    "purple fire",
+    "green fire"
+   ],
+   "add": [
+    "flames",
+    "burn",
+    "hot",
+    "heat",
+    "llamas",
+    "quemar",
+    "arder",
+    "caliente",
+    "calor"
+   ]
+  },
+  {
+   "on": [
+    "dancing",
+    "twerk",
+    "disco",
+    "party",
+    "rave",
+    "milly rock",
+    "macarena"
+   ],
+   "add": [
+    "dance",
+    "moves",
+    "groove",
+    "celebrate",
+    "party time",
+    "bailar",
+    "fiesta",
+    "ritmo",
+    "festejo",
+    "mover el cuerpo"
+   ]
+  },
+  {
+   "on": [
+    "vibing",
+    "cat jam",
+    "head bobbing",
+    "groove"
+   ],
+   "add": [
+    "vibe",
+    "jamming",
+    "catjam",
+    "good music",
+    "vibra",
+    "ritmo",
+    "buena onda"
+   ]
+  },
+  {
+   "on": [
+    "*running",
+    "running away",
+    "chase",
+    "zoomies",
+    "fast",
+    "very fast",
+    "speed"
+   ],
+   "add": [
+    "run",
+    "speed",
+    "escape",
+    "hurry",
+    "quick",
+    "zoom",
+    "escapar",
+    "velocidad",
+    "apurado",
+    "veloz"
+   ]
+  },
+  {
+   "on": [
+    "jumping",
+    "jump",
+    "trampoline",
+    "bouncing",
+    "bounce"
+   ],
+   "add": [
+    "leap",
+    "hop",
+    "boing",
+    "brincar",
+    "brinco"
+   ]
+  },
+  {
+   "on": [
+    "falling",
+    "fail",
+    "clumsy",
+    "stumbling",
+    "trip",
+    "crash",
+    "thrown away"
+   ],
+   "add": [
+    "fall",
+    "oops",
+    "accident",
+    "epic fail",
+    "caerse",
+    "accidente",
+    "ups",
+    "fracaso"
+   ]
+  },
+  {
+   "on": [
+    "flying",
+    "plane",
+    "flight",
+    "skydiving",
+    "jumping out"
+   ],
+   "add": [
+    "fly",
+    "air",
+    "high",
+    "volar",
+    "aire",
+    "altura",
+    "avion"
+   ]
+  },
+  {
+   "on": [
+    "eating",
+    "hungry",
+    "food",
+    "munching",
+    "*eating",
+    "delicious",
+    "food bowl",
+    "kibble"
+   ],
+   "add": [
+    "eat",
+    "meal",
+    "snack",
+    "yummy",
+    "nom nom",
+    "starving",
+    "dinner",
+    "lunch",
+    "rico",
+    "hambriento",
+    "almuerzo",
+    "cena",
+    "merienda"
+   ]
+  },
+  {
+   "on": [
+    "drinking",
+    "drink",
+    "soda",
+    "coke",
+    "pepsi",
+    "milk",
+    "beer",
+    "thirsty"
+   ],
+   "add": [
+    "beverage",
+    "sip",
+    "thirst",
+    "beber",
+    "tomar",
+    "sed",
+    "bebida",
+    "trago"
+   ]
+  },
+  {
+   "on": [
+    "beer"
+   ],
+   "add": [
+    "alcohol",
+    "bar",
+    "drunk",
+    "birra",
+    "borracho"
+   ]
+  },
+  {
+   "on": [
+    "burger",
+    "hamburger",
+    "pizza",
+    "hash brown",
+    "mcdonalds",
+    "fast food",
+    "potato chips",
+    "chips bag"
+   ],
+   "add": [
+    "junk food",
+    "comida chatarra",
+    "comida rapida"
+   ]
+  },
+  {
+   "on": [
+    "sandwich",
+    "bread",
+    "baguette",
+    "toast",
+    "bagel",
+    "cat sandwich"
+   ],
+   "add": [
+    "bakery",
+    "breakfast",
+    "panaderia",
+    "desayuno",
+    "sanguche"
+   ]
+  },
+  {
+   "on": [
+    "cake",
+    "ice cream",
+    "candy",
+    "cookies",
+    "lollipop",
+    "popsicle"
+   ],
+   "add": [
+    "dessert",
+    "sweets",
+    "sugar",
+    "postre",
+    "dulces",
+    "azucar"
+   ]
+  },
+  {
+   "on": [
+    "watermelon",
+    "strawberry",
+    "banana",
+    "apple",
+    "pineapple",
+    "orange"
+   ],
+   "add": [
+    "fruit",
+    "fruta"
+   ]
+  },
+  {
+   "on": [
+    "bath",
+    "bathtub",
+    "bath time",
+    "shower",
+    "wet cat",
+    "foam",
+    "bubbles",
+    "hot spring"
+   ],
+   "add": [
+    "wash",
+    "clean",
+    "soap",
+    "wet",
+    "jabon",
+    "mojado",
+    "limpio",
+    "ducha",
+    "lavarse"
+   ]
+  },
+  {
+   "on": [
+    "rain",
+    "storm",
+    "umbrella"
+   ],
+   "add": [
+    "weather",
+    "rainy",
+    "wet",
+    "clima",
+    "mojado",
+    "lluvioso"
+   ]
+  },
+  {
+   "on": [
+    "snow",
+    "winter",
+    "frozen",
+    "ice",
+    "snowman",
+    "snowball",
+    "winter hat"
+   ],
+   "add": [
+    "cold",
+    "freezing",
+    "frio",
+    "helado",
+    "congelado",
+    "nevando"
+   ]
+  },
+  {
+   "on": [
+    "beach",
+    "sea",
+    "ocean",
+    "pool",
+    "swimming",
+    "waves"
+   ],
+   "add": [
+    "water",
+    "summer",
+    "vacation",
+    "agua",
+    "verano",
+    "vacaciones",
+    "nadar"
+   ]
+  },
+  {
+   "on": [
+    "night",
+    "dark"
+   ],
+   "add": [
+    "nighttime",
+    "darkness",
+    "shadows",
+    "oscuridad",
+    "nocturno"
+   ]
+  },
+  {
+   "on": [
+    "christmas",
+    "santa",
+    "merry christmas",
+    "christmas tree",
+    "ornament"
+   ],
+   "add": [
+    "xmas",
+    "holidays",
+    "gift",
+    "december",
+    "fiestas",
+    "regalo",
+    "diciembre",
+    "navideño"
+   ]
+  },
+  {
+   "on": [
+    "birthday",
+    "happy birthday",
+    "party hat"
+   ],
+   "add": [
+    "bday",
+    "hbd",
+    "celebrate",
+    "congrats",
+    "cumple",
+    "festejo",
+    "felicitaciones"
+   ]
+  },
+  {
+   "on": [
+    "congratulations",
+    "congrats",
+    "congrat",
+    "applause",
+    "clapping",
+    "impressed"
+   ],
+   "add": [
+    "well done",
+    "good job",
+    "bravo",
+    "nice",
+    "proud of you",
+    "felicitaciones",
+    "bien hecho",
+    "buen trabajo"
+   ]
+  },
+  {
+   "on": [
+    "hi",
+    "hello",
+    "greeting",
+    "waving",
+    "haii",
+    "howdy",
+    "meowdy"
+   ],
+   "add": [
+    "hey",
+    "sup",
+    "welcome",
+    "good morning",
+    "wave",
+    "buenas",
+    "buen dia",
+    "buenos dias",
+    "bienvenido",
+    "que tal",
+    "saludos"
+   ]
+  },
+  {
+   "on": [
+    "bye",
+    "gone",
+    "leaving",
+    "disappearing",
+    "walking away",
+    "out",
+    "im out",
+    "vanished"
+   ],
+   "add": [
+    "goodbye",
+    "see you",
+    "cya",
+    "im leaving",
+    "gtg",
+    "left",
+    "chau",
+    "me voy",
+    "nos vemos",
+    "hasta luego",
+    "irse"
+   ]
+  },
+  {
+   "on": [
+    "no",
+    "nope",
+    "finger wag",
+    "shaking head",
+    "nuh uh",
+    "disagree",
+    "refusing"
+   ],
+   "add": [
+    "nah",
+    "deny",
+    "never",
+    "reject",
+    "refuse",
+    "negar",
+    "jamas",
+    "nunca",
+    "rechazo",
+    "de ninguna manera",
+    "nop"
+   ]
+  },
+  {
+   "on": [
+    "yes",
+    "yep",
+    "nodding",
+    "agree",
+    "heck yeah",
+    "hell yeah",
+    "oh yeah",
+    "on god"
+   ],
+   "add": [
+    "yeah",
+    "true",
+    "correct",
+    "ok",
+    "sure",
+    "facts",
+    "claro",
+    "obvio",
+    "exacto",
+    "verdad",
+    "de una"
+   ]
+  },
+  {
+   "on": [
+    "please",
+    "begging",
+    "praying"
+   ],
+   "add": [
+    "pls",
+    "plz",
+    "beg",
+    "pray",
+    "hope",
+    "porfa",
+    "rogar",
+    "rezar",
+    "suplica",
+    "ojala"
+   ]
+  },
+  {
+   "on": [
+    "shut up",
+    "silence",
+    "shh",
+    "finger on lips"
+   ],
+   "add": [
+    "quiet",
+    "stfu",
+    "be quiet",
+    "stop talking",
+    "cierra la boca",
+    "shhh",
+    "haz silencio"
+   ]
+  },
+  {
+   "on": [
+    "yapping",
+    "talking",
+    "talking too much",
+    "ranting",
+    "rambling"
+   ],
+   "add": [
+    "yap",
+    "yapper",
+    "blah blah",
+    "talks a lot",
+    "chatty",
+    "hablar",
+    "charlatan",
+    "bla bla",
+    "charla",
+    "no se calla"
+   ]
+  },
+  {
+   "on": [
+    "thinking",
+    "think about it"
+   ],
+   "add": [
+    "think",
+    "hmm",
+    "idea",
+    "pensar",
+    "mmm",
+    "reflexionar"
+   ]
+  },
+  {
+   "on": [
+    "waiting"
+   ],
+   "add": [
+    "wait",
+    "still waiting",
+    "bored",
+    "any minute now",
+    "aburrido",
+    "paciencia",
+    "sigo esperando"
+   ]
+  },
+  {
+   "on": [
+    "ignored",
+    "blocked",
+    "you left me on read",
+    "talking to a wall",
+    "nobody listening",
+    "block"
+   ],
+   "add": [
+    "ignore",
+    "seen",
+    "no reply",
+    "ghosted",
+    "left on read",
+    "ignorar",
+    "visto",
+    "sin respuesta",
+    "bloquear"
+   ]
+  },
+  {
+   "on": [
+    "sorry",
+    "im sorry",
+    "apology"
+   ],
+   "add": [
+    "apologize",
+    "forgive me",
+    "my bad",
+    "perdoname",
+    "disculpas",
+    "mala mia"
+   ]
+  },
+  {
+   "on": [
+    "crazy",
+    "insane",
+    "the voices",
+    "i am going insane",
+    "asylum",
+    "padded room",
+    "steam crazy"
+   ],
+   "add": [
+    "losing it",
+    "losing my mind",
+    "mental",
+    "unhinged",
+    "psycho",
+    "locura",
+    "enloquecer",
+    "perder la cabeza",
+    "demente"
+   ]
+  },
+  {
+   "on": [
+    "shaking"
+   ],
+   "add": [
+    "shake",
+    "tremble",
+    "vibrate",
+    "vibrar",
+    "temblar",
+    "sacudir"
+   ]
+  },
+  {
+   "on": [
+    "stressed"
+   ],
+   "add": [
+    "stress",
+    "overwhelmed",
+    "pressure",
+    "estres",
+    "ansiedad",
+    "nervios",
+    "agobiado"
+   ]
+  },
+  {
+   "on": [
+    "stupid",
+    "dumb",
+    "brain damage"
+   ],
+   "add": [
+    "idiot",
+    "dumbass",
+    "brainless",
+    "no brain",
+    "idiota",
+    "burro",
+    "sin cerebro"
+   ]
+  },
+  {
+   "on": [
+    "smart",
+    "nerd",
+    "erm actually"
+   ],
+   "add": [
+    "genius",
+    "intelligent",
+    "big brain",
+    "know it all",
+    "genio",
+    "listo",
+    "cerebrito",
+    "sabelotodo"
+   ]
+  },
+  {
+   "on": [
+    "cringe",
+    "awkward"
+   ],
+   "add": [
+    "embarrassing",
+    "awkward",
+    "yikes",
+    "verguenza",
+    "incomodo",
+    "que pena"
+   ]
+  },
+  {
+   "on": [
+    "cool",
+    "sunglasses",
+    "swag",
+    "deal with it",
+    "awesome"
+   ],
+   "add": [
+    "swag",
+    "stylish",
+    "badass",
+    "boss",
+    "epic",
+    "canchero",
+    "estilo",
+    "facha",
+    "copado"
+   ]
+  },
+  {
+   "on": [
+    "chill",
+    "relaxed",
+    "calm",
+    "chilling",
+    "cozy",
+    "chill guy"
+   ],
+   "add": [
+    "chill",
+    "peaceful",
+    "comfy",
+    "relax",
+    "tranqui",
+    "relajarse",
+    "paz",
+    "descanso",
+    "comodo"
+   ]
+  },
+  {
+   "on": [
+    "shy",
+    "blushing",
+    "embarrassed",
+    "covering face"
+   ],
+   "add": [
+    "blush",
+    "bashful",
+    "hide my face",
+    "sonrojo",
+    "vergonzoso",
+    "pudor"
+   ]
+  },
+  {
+   "on": [
+    "flirting",
+    "rizz",
+    "wink",
+    "winking",
+    "seductive",
+    "rizz face"
+   ],
+   "add": [
+    "flirt",
+    "rizzler",
+    "smooth",
+    "hey there",
+    "coqueto",
+    "seducir",
+    "ligar",
+    "chamuyo"
+   ]
+  },
+  {
+   "on": [
+    "gaming",
+    "gamer",
+    "video game",
+    "gamer chair",
+    "gaming chair"
+   ],
+   "add": [
+    "gamer",
+    "games",
+    "play",
+    "videogames",
+    "juego",
+    "partida",
+    "jugador"
+   ]
+  },
+  {
+   "on": [
+    "skill issue"
+   ],
+   "add": [
+    "noob",
+    "bad at the game",
+    "git gud",
+    "you suck",
+    "malo",
+    "manco",
+    "aprende a jugar"
+   ]
+  },
+  {
+   "on": [
+    "loss",
+    "losing",
+    "i lost",
+    "cant win",
+    "common kasper l"
+   ],
+   "add": [
+    "lose",
+    "defeat",
+    "take the l",
+    "rip",
+    "perder",
+    "derrota",
+    "perdiste"
+   ]
+  },
+  {
+   "on": [
+    "winning",
+    "gg",
+    "goal"
+   ],
+   "add": [
+    "win",
+    "victory",
+    "dub",
+    "ganar",
+    "victoria",
+    "ganaste"
+   ]
+  },
+  {
+   "on": [
+    "overwatch",
+    "genji",
+    "hanzo",
+    "mei",
+    "sombra"
+   ],
+   "add": [
+    "blizzard",
+    "ow",
+    "hero shooter",
+    "fps",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "valorant",
+    "killjoy"
+   ],
+   "add": [
+    "riot games",
+    "fps",
+    "shooter",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "cs go",
+    "s1mple"
+   ],
+   "add": [
+    "counter strike",
+    "csgo",
+    "cs2",
+    "fps",
+    "shooter",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "*voltaic",
+    "kovaaks",
+    "aim training",
+    "aim",
+    "new aim lab high score",
+    "35 unans vs 1 tensei",
+    "aimbot"
+   ],
+   "add": [
+    "aimlabs",
+    "aim lab",
+    "aim trainer",
+    "benchmark",
+    "fps",
+    "entrenar punteria",
+    "apuntar"
+   ]
+  },
+  {
+   "on": [
+    "tf2",
+    "team fortress 2"
+   ],
+   "add": [
+    "valve",
+    "shooter",
+    "fps",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "league of legends"
+   ],
+   "add": [
+    "lol",
+    "riot games",
+    "moba",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "minecraft",
+    "steve"
+   ],
+   "add": [
+    "mojang",
+    "blocks",
+    "sandbox game",
+    "videojuego",
+    "cubos"
+   ]
+  },
+  {
+   "on": [
+    "mario"
+   ],
+   "add": [
+    "super mario",
+    "nintendo",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "sonic",
+    "eggman"
+   ],
+   "add": [
+    "sega",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "zelda"
+   ],
+   "add": [
+    "nintendo",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "donkey kong",
+    "cranky kong"
+   ],
+   "add": [
+    "nintendo",
+    "gorilla",
+    "videojuego",
+    "mono"
+   ]
+  },
+  {
+   "on": [
+    "clash royale"
+   ],
+   "add": [
+    "supercell",
+    "mobile game",
+    "emote",
+    "juego de celular"
+   ]
+  },
+  {
+   "on": [
+    "fortnite time"
+   ],
+   "add": [
+    "fortnite",
+    "battle royale",
+    "epic games",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "resident evil",
+    "wesker"
+   ],
+   "add": [
+    "capcom",
+    "zombies",
+    "horror game",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "dark souls"
+   ],
+   "add": [
+    "souls",
+    "fromsoftware",
+    "hard game",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "among us"
+   ],
+   "add": [
+    "amogus",
+    "impostor",
+    "crewmate",
+    "sus",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "club penguin"
+   ],
+   "add": [
+    "virtual world",
+    "old internet",
+    "pinguino",
+    "juego viejo"
+   ]
+  },
+  {
+   "on": [
+    "call of duty",
+    "black ops"
+   ],
+   "add": [
+    "cod",
+    "shooter",
+    "fps",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "warhammer",
+    "space marine"
+   ],
+   "add": [
+    "40k",
+    "warhammer 40000",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "sea of thieves"
+   ],
+   "add": [
+    "pirates",
+    "xbox",
+    "piratas",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "garrys mod"
+   ],
+   "add": [
+    "gmod",
+    "source engine",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "pubg"
+   ],
+   "add": [
+    "battle royale",
+    "mobile game",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "rust"
+   ],
+   "add": [
+    "survival game",
+    "videojuego"
+   ]
+  },
+  {
+   "on": [
+    "league of legends",
+    "overwatch",
+    "valorant",
+    "cs go",
+    "minecraft",
+    "fortnite time",
+    "tf2"
+   ],
+   "add": [
+    "gaming",
+    "gamer"
+   ]
+  },
+  {
+   "on": [
+    "spongebob",
+    "patrick"
+   ],
+   "add": [
+    "nickelodeon",
+    "cartoon",
+    "dibujos animados",
+    "caricatura"
+   ]
+  },
+  {
+   "on": [
+    "the simpsons",
+    "homer simpson"
+   ],
+   "add": [
+    "cartoon",
+    "tv show",
+    "dibujos animados",
+    "caricatura",
+    "amarillo"
+   ]
+  },
+  {
+   "on": [
+    "shrek"
+   ],
+   "add": [
+    "ogre",
+    "dreamworks",
+    "movie",
+    "ogro",
+    "pelicula",
+    "burro"
+   ]
+  },
+  {
+   "on": [
+    "disney",
+    "donald duck",
+    "ariel",
+    "winnie the pooh"
+   ],
+   "add": [
+    "cartoon",
+    "animated",
+    "dibujos animados",
+    "caricatura"
+   ]
+  },
+  {
+   "on": [
+    "tom and jerry",
+    "tom",
+    "jerry"
+   ],
+   "add": [
+    "cartoon",
+    "dibujos animados",
+    "caricatura",
+    "gato y raton"
+   ]
+  },
+  {
+   "on": [
+    "scooby doo",
+    "shaggy"
+   ],
+   "add": [
+    "cartoon",
+    "mystery",
+    "dibujos animados",
+    "caricatura",
+    "misterio"
+   ]
+  },
+  {
+   "on": [
+    "toy story",
+    "woody",
+    "buzz lightyear",
+    "buzz"
+   ],
+   "add": [
+    "pixar",
+    "disney",
+    "movie",
+    "toys",
+    "pelicula",
+    "juguetes"
+   ]
+  },
+  {
+   "on": [
+    "mike wazowski",
+    "monsters inc"
+   ],
+   "add": [
+    "pixar",
+    "disney",
+    "movie",
+    "monster",
+    "pelicula",
+    "monstruo"
+   ]
+  },
+  {
+   "on": [
+    "ratatouille",
+    "skinner"
+   ],
+   "add": [
+    "pixar",
+    "disney",
+    "movie",
+    "cooking",
+    "pelicula",
+    "cocina"
+   ]
+  },
+  {
+   "on": [
+    "lightning mcqueen"
+   ],
+   "add": [
+    "pixar",
+    "disney",
+    "movie",
+    "race car",
+    "pelicula",
+    "auto de carreras"
+   ]
+  },
+  {
+   "on": [
+    "megamind"
+   ],
+   "add": [
+    "dreamworks",
+    "movie",
+    "villain",
+    "blue guy",
+    "pelicula",
+    "megamente"
+   ]
+  },
+  {
+   "on": [
+    "penguins of madagascar",
+    "kowalski"
+   ],
+   "add": [
+    "dreamworks",
+    "kowalski analysis",
+    "pelicula",
+    "madagascar"
+   ]
+  },
+  {
+   "on": [
+    "minion"
+   ],
+   "add": [
+    "despicable me",
+    "movie",
+    "pelicula",
+    "mi villano favorito"
+   ]
+  },
+  {
+   "on": [
+    "boss baby"
+   ],
+   "add": [
+    "dreamworks",
+    "movie",
+    "pelicula",
+    "un jefe en pañales"
+   ]
+  },
+  {
+   "on": [
+    "garfield"
+   ],
+   "add": [
+    "lasagna",
+    "cartoon",
+    "caricatura",
+    "lasaña"
+   ]
+  },
+  {
+   "on": [
+    "breaking bad",
+    "gus fring",
+    "saul goodman"
+   ],
+   "add": [
+    "better call saul",
+    "tv show",
+    "lawyer",
+    "serie",
+    "abogado"
+   ]
+  },
+  {
+   "on": [
+    "dexter",
+    "doakes"
+   ],
+   "add": [
+    "tv show",
+    "i know what you are",
+    "serie"
+   ]
+  },
+  {
+   "on": [
+    "peaky blinders",
+    "tommy shelby"
+   ],
+   "add": [
+    "by order of the peaky blinders",
+    "gangster",
+    "tv show",
+    "flat cap",
+    "serie",
+    "mafia",
+    "boina"
+   ]
+  },
+  {
+   "on": [
+    "homelander",
+    "the boys"
+   ],
+   "add": [
+    "superhero",
+    "tv show",
+    "serie",
+    "superheroe",
+    "amazon"
+   ]
+  },
+  {
+   "on": [
+    "patrick bateman",
+    "american psycho"
+   ],
+   "add": [
+    "christian bale",
+    "literally me",
+    "movie",
+    "sigma male",
+    "pelicula",
+    "psicopata"
+   ]
+  },
+  {
+   "on": [
+    "jarvis",
+    "iron man"
+   ],
+   "add": [
+    "tony stark",
+    "marvel",
+    "avengers",
+    "movie",
+    "pelicula",
+    "superheroe"
+   ]
+  },
+  {
+   "on": [
+    "thanos"
+   ],
+   "add": [
+    "marvel",
+    "avengers",
+    "movie",
+    "villain",
+    "pelicula",
+    "vengadores"
+   ]
+  },
+  {
+   "on": [
+    "harry potter",
+    "dumbledore"
+   ],
+   "add": [
+    "hogwarts",
+    "wizard",
+    "magic",
+    "movie",
+    "pelicula",
+    "mago",
+    "magia"
+   ]
+  },
+  {
+   "on": [
+    "gandalf"
+   ],
+   "add": [
+    "lord of the rings",
+    "lotr",
+    "wizard",
+    "movie",
+    "el señor de los anillos",
+    "mago",
+    "pelicula"
+   ]
+  },
+  {
+   "on": [
+    "wizard",
+    "i cast",
+    "spell",
+    "magic",
+    "magic trick"
+   ],
+   "add": [
+    "magic",
+    "sorcerer",
+    "abracadabra",
+    "hechicero",
+    "magia",
+    "mago"
+   ]
+  },
+  {
+   "on": [
+    "star wars",
+    "yoda"
+   ],
+   "add": [
+    "jedi",
+    "movie",
+    "pelicula",
+    "la guerra de las galaxias"
+   ]
+  },
+  {
+   "on": [
+    "lego",
+    "lego batman"
+   ],
+   "add": [
+    "toy",
+    "bricks",
+    "juguete",
+    "ladrillos"
+   ]
+  },
+  {
+   "on": [
+    "t-rex",
+    "dinosaur",
+    "jurassic park"
+   ],
+   "add": [
+    "dino",
+    "prehistoric",
+    "prehistorico"
+   ]
+  },
+  {
+   "on": [
+    "parks and rec"
+   ],
+   "add": [
+    "tv show",
+    "sitcom",
+    "right to jail",
+    "serie"
+   ]
+  },
+  {
+   "on": [
+    "avatar",
+    "zuko"
+   ],
+   "add": [
+    "avatar the last airbender",
+    "atla",
+    "la leyenda de aang",
+    "serie",
+    "caricatura"
+   ]
+  },
+  {
+   "on": [
+    "anime",
+    "demon slayer",
+    "zenitsu",
+    "dragon ball",
+    "vegeta",
+    "piccolo",
+    "kakegurui",
+    "yumeko"
+   ],
+   "add": [
+    "manga",
+    "japanese",
+    "weeb",
+    "otaku",
+    "japon",
+    "animacion"
+   ]
+  },
+  {
+   "on": [
+    "demon slayer",
+    "zenitsu"
+   ],
+   "add": [
+    "kimetsu no yaiba",
+    "guardianes de la noche"
+   ]
+  },
+  {
+   "on": [
+    "dragon ball",
+    "vegeta",
+    "piccolo"
+   ],
+   "add": [
+    "dbz",
+    "goku",
+    "saiyan"
+   ]
+  },
+  {
+   "on": [
+    "powerpuff girls",
+    "mojo jojo"
+   ],
+   "add": [
+    "cartoon network",
+    "caricatura",
+    "dibujos animados"
+   ]
+  },
+  {
+   "on": [
+    "pingu"
+   ],
+   "add": [
+    "noot noot",
+    "claymation",
+    "caricatura",
+    "plastilina"
+   ]
+  },
+  {
+   "on": [
+    "pepe",
+    "peepo"
+   ],
+   "add": [
+    "frog",
+    "twitch emote",
+    "sapo",
+    "rana"
+   ]
+  },
+  {
+   "on": [
+    "emoji",
+    "emoticon",
+    "smiley face"
+   ],
+   "add": [
+    "face",
+    "emote",
+    "reaction",
+    "carita",
+    "emoticono"
+   ]
+  },
+  {
+   "on": [
+    "*steam happy",
+    "steam sad",
+    "steam crazy"
+   ],
+   "add": [
+    "steam emote",
+    "emoji",
+    "emoticono"
+   ]
+  },
+  {
+   "on": [
+    "chad",
+    "gigachad",
+    "sigma"
+   ],
+   "add": [
+    "alpha",
+    "based",
+    "masculine",
+    "handsome",
+    "strong",
+    "alfa",
+    "macho",
+    "basado",
+    "facha",
+    "hombre fuerte"
+   ]
+  },
+  {
+   "on": [
+    "mewing",
+    "jawline"
+   ],
+   "add": [
+    "jaw",
+    "looksmaxxing",
+    "bye bye",
+    "sigma",
+    "mandibula",
+    "perfil"
+   ]
+  },
+  {
+   "on": [
+    "muscles",
+    "gym",
+    "zyzz",
+    "flexing",
+    "exercise",
+    "pull ups",
+    "abs"
+   ],
+   "add": [
+    "workout",
+    "fitness",
+    "strong",
+    "bodybuilder",
+    "gains",
+    "gimnasio",
+    "entrenar",
+    "fuerte",
+    "musculoso",
+    "ejercicio"
+   ]
+  },
+  {
+   "on": [
+    "rickroll",
+    "rick astley"
+   ],
+   "add": [
+    "prank",
+    "troll",
+    "got you",
+    "classic meme",
+    "broma",
+    "te engañe",
+    "cancion"
+   ]
+  },
+  {
+   "on": [
+    "absolute cinema",
+    "cinema",
+    "es cine"
+   ],
+   "add": [
+    "masterpiece",
+    "peak",
+    "movie",
+    "kino",
+    "obra maestra",
+    "pelicula",
+    "arte"
+   ]
+  },
+  {
+   "on": [
+    "streamer",
+    "twitch"
+   ],
+   "add": [
+    "stream",
+    "live",
+    "content creator",
+    "directo",
+    "en vivo"
+   ]
+  },
+  {
+   "on": [
+    "ishowspeed"
+   ],
+   "add": [
+    "youtuber",
+    "streamer",
+    "speed"
+   ]
+  },
+  {
+   "on": [
+    "*music",
+    "singing",
+    "dj",
+    "headphones",
+    "microphone",
+    "accordion",
+    "drums",
+    "record player"
+   ],
+   "add": [
+    "song",
+    "sound",
+    "listen",
+    "cancion",
+    "escuchar",
+    "sonido",
+    "tema"
+   ]
+  },
+  {
+   "on": [
+    "police",
+    "swat",
+    "raid",
+    "sheriff"
+   ],
+   "add": [
+    "cops",
+    "arrest",
+    "fbi open up",
+    "law",
+    "arresto",
+    "ley",
+    "poli"
+   ]
+  },
+  {
+   "on": [
+    "ban",
+    "jail",
+    "no trial"
+   ],
+   "add": [
+    "banned",
+    "mod",
+    "get out",
+    "prison",
+    "baneado",
+    "moderador",
+    "preso",
+    "prision"
+   ]
+  },
+  {
+   "on": [
+    "discord",
+    "discord mod",
+    "discord server",
+    "voice chat",
+    "server"
+   ],
+   "add": [
+    "chat",
+    "group chat",
+    "mod",
+    "vc",
+    "servidor",
+    "grupo",
+    "moderador"
+   ]
+  },
+  {
+   "on": [
+    "waiting for the chat to revive",
+    "dead chat xd"
+   ],
+   "add": [
+    "dead server",
+    "nobody talking",
+    "so quiet",
+    "nadie habla",
+    "servidor muerto"
+   ]
+  },
+  {
+   "on": [
+    "car",
+    "driving",
+    "steering wheel",
+    "drift",
+    "racing"
+   ],
+   "add": [
+    "drive",
+    "vehicle",
+    "road trip",
+    "race",
+    "manejar",
+    "conducir",
+    "vehiculo",
+    "carrera",
+    "viaje"
+   ]
+  },
+  {
+   "on": [
+    "motorcycle"
+   ],
+   "add": [
+    "bike",
+    "motorbike",
+    "moto",
+    "vehiculo"
+   ]
+  },
+  {
+   "on": [
+    "space",
+    "astronaut",
+    "alien",
+    "aliens",
+    "ufo",
+    "zero gravity"
+   ],
+   "add": [
+    "galaxy",
+    "universe",
+    "nasa",
+    "stars",
+    "galaxia",
+    "universo",
+    "marciano",
+    "estrellas"
+   ]
+  },
+  {
+   "on": [
+    "phone",
+    "phone call",
+    "video call",
+    "facetime",
+    "incoming call",
+    "using phone",
+    "checking phone"
+   ],
+   "add": [
+    "call",
+    "ring",
+    "message",
+    "texting",
+    "llamar",
+    "mensaje",
+    "telefono"
+   ]
+  },
+  {
+   "on": [
+    "computer",
+    "laptop",
+    "keyboard",
+    "typing",
+    "tablet"
+   ],
+   "add": [
+    "pc",
+    "online",
+    "work",
+    "internet",
+    "escribir",
+    "trabajo",
+    "en linea"
+   ]
+  },
+  {
+   "on": [
+    "working hard",
+    "office",
+    "meeting",
+    "business",
+    "monday"
+   ],
+   "add": [
+    "work",
+    "job",
+    "boss",
+    "trabajo",
+    "oficina",
+    "jefe",
+    "laburo"
+   ]
+  },
+  {
+   "on": [
+    "school",
+    "studying",
+    "homework help",
+    "teacher",
+    "math"
+   ],
+   "add": [
+    "study",
+    "student",
+    "class",
+    "exam",
+    "learn",
+    "estudiar",
+    "clase",
+    "tarea",
+    "examen",
+    "alumno"
+   ]
+  },
+  {
+   "on": [
+    "money",
+    "casino",
+    "gambling",
+    "slot machine"
+   ],
+   "add": [
+    "cash",
+    "rich",
+    "bet",
+    "lucky",
+    "rico",
+    "apostar",
+    "apuesta",
+    "suerte",
+    "guita"
+   ]
+  },
+  {
+   "on": [
+    "stocks",
+    "crypto"
+   ],
+   "add": [
+    "bitcoin",
+    "market",
+    "invest",
+    "trading",
+    "money",
+    "inversion",
+    "mercado",
+    "dinero"
+   ]
+  },
+  {
+   "on": [
+    "smoking",
+    "*cigarette",
+    "cigar"
+   ],
+   "add": [
+    "smoke",
+    "tobacco",
+    "cig",
+    "humo",
+    "tabaco",
+    "pucho"
+   ]
+  },
+  {
+   "on": [
+    "kid",
+    "baby"
+   ],
+   "add": [
+    "child",
+    "little kid",
+    "niño",
+    "nene",
+    "infantil"
+   ]
+  },
+  {
+   "on": [
+    "old man"
+   ],
+   "add": [
+    "grandpa",
+    "elderly",
+    "abuelo",
+    "señor mayor"
+   ]
+  },
+  {
+   "on": [
+    "basketball",
+    "lebron",
+    "lebron james",
+    "celtics"
+   ],
+   "add": [
+    "nba",
+    "sports",
+    "hoops",
+    "deporte",
+    "cancha"
+   ]
+  },
+  {
+   "on": [
+    "football",
+    "soccer",
+    "goal",
+    "messi",
+    "cristiano ronaldo"
+   ],
+   "add": [
+    "sports",
+    "match",
+    "kick",
+    "deporte",
+    "gol",
+    "partido",
+    "cancha"
+   ]
+  },
+  {
+   "on": [
+    "military",
+    "soldier",
+    "soldiers",
+    "army",
+    "marine",
+    "war",
+    "tank",
+    "ww2",
+    "sir yes sir"
+   ],
+   "add": [
+    "troops",
+    "battle",
+    "uniform",
+    "tropas",
+    "batalla",
+    "ejercito",
+    "uniforme"
+   ]
+  },
+  {
+   "on": [
+    "knight",
+    "sword"
+   ],
+   "add": [
+    "medieval",
+    "armor",
+    "armadura"
+   ]
+  },
+  {
+   "on": [
+    "scary",
+    "creepy",
+    "spooky",
+    "skinwalker",
+    "jumpscare",
+    "cursed",
+    "uncanny",
+    "skeleton",
+    "skull",
+    "backrooms"
+   ],
+   "add": [
+    "horror",
+    "nightmare",
+    "halloween",
+    "monster",
+    "terror",
+    "pesadilla",
+    "monstruo",
+    "escalofriante"
+   ]
+  },
+  {
+   "on": [
+    "poop",
+    "toilet"
+   ],
+   "add": [
+    "bathroom",
+    "shit",
+    "baño",
+    "popo"
+   ]
+  },
+  {
+   "on": [
+    "disgust",
+    "vomit"
+   ],
+   "add": [
+    "gross",
+    "ew",
+    "sick",
+    "asco",
+    "asqueroso",
+    "puaj",
+    "nauseas"
+   ]
+  },
+  {
+   "on": [
+    "cooking",
+    "baking",
+    "chef",
+    "stove",
+    "kitchen"
+   ],
+   "add": [
+    "cook",
+    "recipe",
+    "let him cook",
+    "cocinar",
+    "receta"
+   ]
+  },
+  {
+   "on": [
+    "cleaning",
+    "mop",
+    "broom",
+    "sweeping",
+    "cleaning up"
+   ],
+   "add": [
+    "clean",
+    "chores",
+    "housework",
+    "limpiar",
+    "ordenar",
+    "tareas de la casa"
+   ]
+  },
+  {
+   "on": [
+    "*petting",
+    "head pat",
+    "pat pat",
+    "belly rub",
+    "chin scratch",
+    "head rub"
+   ],
+   "add": [
+    "pet",
+    "pat",
+    "headpat",
+    "good kitty",
+    "mimos",
+    "mimar",
+    "acariciar"
+   ]
+  },
+  {
+   "on": [
+    "tongue out",
+    "licking",
+    "bleh",
+    "mlem",
+    "tongue"
+   ],
+   "add": [
+    "lick",
+    "blep",
+    "mlem",
+    "lamer",
+    "lengua"
+   ]
+  },
+  {
+   "on": [
+    "biting",
+    "bite",
+    "biting arm"
+   ],
+   "add": [
+    "nom",
+    "chomp",
+    "mordisco",
+    "morder"
+   ]
+  },
+  {
+   "on": [
+    "screaming",
+    "yelling",
+    "man screaming"
+   ],
+   "add": [
+    "scream",
+    "shout",
+    "loud",
+    "aaaa",
+    "gritar",
+    "ruidoso",
+    "grito"
+   ]
+  },
+  {
+   "on": [
+    "meowing",
+    "meow"
+   ],
+   "add": [
+    "miau",
+    "loud cat",
+    "maullido",
+    "maullar"
+   ]
+  },
+  {
+   "on": [
+    "peeking",
+    "hiding",
+    "behind you",
+    "lurking"
+   ],
+   "add": [
+    "peek",
+    "hide",
+    "spy",
+    "sneaky",
+    "esconder",
+    "espiar",
+    "escondite"
+   ]
+  },
+  {
+   "on": [
+    "looking around"
+   ],
+   "add": [
+    "searching",
+    "where",
+    "lost",
+    "buscar",
+    "donde",
+    "perdido"
+   ]
+  },
+  {
+   "on": [
+    "spinning",
+    "rolling"
+   ],
+   "add": [
+    "spin",
+    "rotate",
+    "round and round",
+    "girar",
+    "vueltas",
+    "rotar"
+   ]
+  },
+  {
+   "on": [
+    "blurry",
+    "pixelated",
+    "low quality",
+    "deep fried"
+   ],
+   "add": [
+    "low res",
+    "bad quality",
+    "baja calidad",
+    "mala calidad"
+   ]
+  },
+  {
+   "on": [
+    "close up",
+    "zoomed in"
+   ],
+   "add": [
+    "zoom",
+    "face",
+    "up close",
+    "de cerca",
+    "cara"
+   ]
+  },
+  {
+   "on": [
+    "selfie",
+    "taking a photo",
+    "caught in 4k"
+   ],
+   "add": [
+    "photo",
+    "picture",
+    "pic",
+    "foto",
+    "fotografia"
+   ]
+  },
+  {
+   "on": [
+    "fancy",
+    "elegant",
+    "tea",
+    "polite",
+    "top hat"
+   ],
+   "add": [
+    "classy",
+    "formal",
+    "gentleman",
+    "rich",
+    "clase",
+    "formal",
+    "educado"
+   ]
+  },
+  {
+   "on": [
+    "suit",
+    "tie",
+    "fixing tie",
+    "bow tie"
+   ],
+   "add": [
+    "formal",
+    "businessman",
+    "gentleman",
+    "formal",
+    "hombre de negocios"
+   ]
+  },
+  {
+   "on": [
+    "costume",
+    "*hat",
+    "mascot costume"
+   ],
+   "add": [
+    "dress up",
+    "outfit",
+    "disfrazado",
+    "vestido"
+   ]
+  },
+  {
+   "on": [
+    "lock in",
+    "focus",
+    "focused",
+    "locked in",
+    "concentrating"
+   ],
+   "add": [
+    "concentrate",
+    "serious",
+    "grind",
+    "get to work",
+    "concentrarse",
+    "enfocado",
+    "a trabajar",
+    "pilas"
+   ]
+  },
+  {
+   "on": [
+    "disappointed",
+    "smh",
+    "frown",
+    "sigh",
+    "sighing"
+   ],
+   "add": [
+    "disappointment",
+    "facepalm",
+    "let down",
+    "decepcion",
+    "que mal",
+    "desilusion"
+   ]
+  },
+  {
+   "on": [
+    "bruh"
+   ],
+   "add": [
+    "bro",
+    "seriously",
+    "come on",
+    "en serio",
+    "hermano"
+   ]
+  },
+  {
+   "on": [
+    "jealous"
+   ],
+   "add": [
+    "envy",
+    "celos",
+    "envidia"
+   ]
+  },
+  {
+   "on": [
+    "friends",
+    "fist bump",
+    "handshake",
+    "dab up",
+    "dab me up",
+    "high five",
+    "cats"
+   ],
+   "add": [
+    "friendship",
+    "buddies",
+    "together",
+    "amistad",
+    "juntos",
+    "compañeros"
+   ]
+  },
+  {
+   "on": [
+    "handshake",
+    "deal",
+    "agreement"
+   ],
+   "add": [
+    "deal",
+    "agreement",
+    "nice to meet you",
+    "trato",
+    "acuerdo",
+    "mucho gusto"
+   ]
+  },
+  {
+   "on": [
+    "pointing",
+    "pointing at you",
+    "pointing up",
+    "red arrow"
+   ],
+   "add": [
+    "point",
+    "look at this",
+    "this one",
+    "señalar",
+    "mira esto"
+   ]
+  },
+  {
+   "on": [
+    "box",
+    "cardboard box"
+   ],
+   "add": [
+    "package",
+    "cardboard",
+    "paquete",
+    "carton"
+   ]
+  },
+  {
+   "on": [
+    "book",
+    "reading",
+    "reading letter"
+   ],
+   "add": [
+    "read",
+    "study",
+    "leer",
+    "lectura"
+   ]
+  },
+  {
+   "on": [
+    "writing"
+   ],
+   "add": [
+    "write",
+    "notes",
+    "taking notes",
+    "notas",
+    "anotar"
+   ]
+  },
+  {
+   "on": [
+    "grass",
+    "field",
+    "forest",
+    "garden",
+    "bush"
+   ],
+   "add": [
+    "nature",
+    "outdoors",
+    "touch grass",
+    "naturaleza",
+    "aire libre",
+    "afuera"
+   ]
+  },
+  {
+   "on": [
+    "fat",
+    "chubby",
+    "round",
+    "loaf"
+   ],
+   "add": [
+    "chonky",
+    "big",
+    "heavy",
+    "chonk",
+    "grande",
+    "pesado",
+    "panzon"
+   ]
+  },
+  {
+   "on": [
+    "loaf"
+   ],
+   "add": [
+    "cat loaf",
+    "bread cat",
+    "gato pan"
+   ]
+  },
+  {
+   "on": [
+    "tiny",
+    "small",
+    "newborn"
+   ],
+   "add": [
+    "small",
+    "little",
+    "smol",
+    "mini",
+    "pequeñito"
+   ]
+  },
+  {
+   "on": [
+    "butt",
+    "twerk"
+   ],
+   "add": [
+    "ass",
+    "booty",
+    "shake it",
+    "trasero",
+    "mover el culo"
+   ]
+  },
+  {
+   "on": [
+    "bald"
+   ],
+   "add": [
+    "no hair",
+    "shaved head",
+    "sin pelo",
+    "pelon"
+   ]
+  },
+  {
+   "on": [
+    "shirtless"
+   ],
+   "add": [
+    "no shirt",
+    "topless",
+    "sin remera",
+    "sin camiseta"
+   ]
+  },
+  {
+   "on": [
+    "beard"
+   ],
+   "add": [
+    "facial hair",
+    "barbudo"
+   ]
+  },
+  {
+   "on": [
+    "weird",
+    "strange"
+   ],
+   "add": [
+    "odd",
+    "bizarre",
+    "extraño",
+    "bizarro",
+    "rarisimo"
+   ]
+  },
+  {
+   "on": [
+    "speech bubble"
+   ],
+   "add": [
+    "reply",
+    "they said this",
+    "respuesta",
+    "burbuja"
+   ]
+  },
+  {
+   "on": [
+    "l ratio touch grass cope mald didnt ask",
+    "l ratio dont care being silly frolicking having fun outside",
+    "ratio",
+    "didnt ask",
+    "sorry kid cope harder"
+   ],
+   "add": [
+    "cope",
+    "seethe",
+    "owned",
+    "nobody asked",
+    "nadie pregunto",
+    "perdiste"
+   ]
+  },
+  {
+   "on": [
+    "scam",
+    "hacked",
+    "fake"
+   ],
+   "add": [
+    "fraud",
+    "phishing",
+    "hacker",
+    "fraude",
+    "hackeo",
+    "falso"
+   ]
+  },
+  {
+   "on": [
+    "robbery",
+    "hostage",
+    "stealing",
+    "stealing gif",
+    "another easy steal",
+    "stealing food"
+   ],
+   "add": [
+    "thief",
+    "robber",
+    "steal",
+    "yoink",
+    "ladron",
+    "robar",
+    "chorro"
+   ]
+  },
+  {
+   "on": [
+    "ai"
+   ],
+   "add": [
+    "ai generated",
+    "artificial intelligence",
+    "inteligencia artificial"
+   ]
+  },
+  {
+   "on": [
+    "black and white"
+   ],
+   "add": [
+    "monochrome",
+    "grayscale",
+    "sin color",
+    "en blanco y negro"
+   ]
+  },
+  {
+   "on": [
+    "colorful",
+    "rgb",
+    "disco",
+    "rainbow"
+   ],
+   "add": [
+    "lights",
+    "neon",
+    "luces",
+    "neon",
+    "arcoiris"
+   ]
+  },
+  {
+   "on": [
+    "glowing",
+    "bright",
+    "flash",
+    "flashbang",
+    "glowing"
+   ],
+   "add": [
+    "light",
+    "shine",
+    "blinding",
+    "luz",
+    "brillo",
+    "brillar"
+   ]
+  },
+  {
+   "on": [
+    "doctor",
+    "diagnosis skill issue"
+   ],
+   "add": [
+    "hospital",
+    "medicine",
+    "hospital",
+    "medicina"
+   ]
+  },
+  {
+   "on": [
+    "paw",
+    "paws",
+    "paw up",
+    "paws up",
+    "paw beans"
+   ],
+   "add": [
+    "toe beans",
+    "bean toes",
+    "patita",
+    "patitas",
+    "almohadillas"
+   ]
+  },
+  {
+   "on": [
+    "flip",
+    "backflip"
+   ],
+   "add": [
+    "somersault",
+    "trick",
+    "stunt",
+    "mortal",
+    "acrobacia",
+    "pirueta"
+   ]
+  },
+  {
+   "on": [
+    "box",
+    "cage",
+    "let me out"
+   ],
+   "add": [
+    "trapped",
+    "stuck",
+    "encerrado",
+    "atrapado"
+   ]
+  },
+  {
+   "on": [
+    "plush",
+    "toy",
+    "teddy bear"
+   ],
+   "add": [
+    "stuffed animal",
+    "toy",
+    "juguete",
+    "peluche"
+   ]
+  },
+  {
+   "on": [
+    "computer",
+    "gaming",
+    "headphones"
+   ],
+   "add": [
+    "setup",
+    "pc"
+   ]
+  },
+  {
+   "on": [
+    "useless",
+    "it is pointless",
+    "giving up",
+    "done with life"
+   ],
+   "add": [
+    "give up",
+    "whats the point",
+    "rendirse",
+    "para que",
+    "me rindo"
+   ]
+  },
+  {
+   "on": [
+    "its so over"
+   ],
+   "add": [
+    "we are so back",
+    "doomed",
+    "the end",
+    "fin",
+    "se termino",
+    "estamos acabados"
+   ]
+  },
+  {
+   "on": [
+    "betrayal"
+   ],
+   "add": [
+    "betrayed",
+    "traitor",
+    "traidor",
+    "traicionado"
+   ]
+  },
+  {
+   "on": [
+    "thank you for your service"
+   ],
+   "add": [
+    "thanks",
+    "thank you",
+    "respect",
+    "gracias",
+    "agradecer",
+    "respeto"
+   ]
+  },
+  {
+   "on": [
+    "hats off",
+    "respect",
+    "salute"
+   ],
+   "add": [
+    "respect",
+    "thank you",
+    "honor",
+    "respeto",
+    "gracias"
+   ]
+  },
+  {
+   "on": [
+    "you cannot ragebait me"
+   ],
+   "add": [
+    "rage bait",
+    "not falling for it",
+    "no caigo",
+    "provocar"
+   ]
+  },
+  {
+   "on": [
+    "fortune cookie"
+   ],
+   "add": [
+    "chinese food",
+    "prediction",
+    "comida china"
+   ]
+  },
+  {
+   "on": [
+    "street",
+    "road",
+    "parking lot"
+   ],
+   "add": [
+    "outside",
+    "city",
+    "ciudad",
+    "afuera",
+    "calle"
+   ]
+  }
+ ],
+ "folders": {
+  "Happy & Dancing": [
+   "dancing",
+   "happy",
+   "excited",
+   "celebrating",
+   "yippee",
+   "happy cat",
+   "steam happy",
+   "vibing",
+   "cat jam",
+   "groove",
+   "disco",
+   "party",
+   "rave",
+   "twerk",
+   "happy birthday",
+   "birthday",
+   "congratulations",
+   "congrats",
+   "congrat",
+   "applause",
+   "clapping",
+   "fist pump",
+   "milly rock",
+   "macarena",
+   "heck yeah",
+   "hell yeah",
+   "oh yeah",
+   "head bobbing",
+   "smiling",
+   "smile"
+  ],
+  "Laughing": [
+   "laughing",
+   "giggling",
+   "giggle",
+   "hehe",
+   "hehehe",
+   "eeheehee",
+   "heheheha",
+   "mwehehe",
+   "evil laugh",
+   "trying not to laugh"
+  ],
+  "Sad": [
+   "sad",
+   "crying",
+   "sobbing",
+   "sad eyes",
+   "despair",
+   "steam sad",
+   "depressed",
+   "lonely",
+   "alone",
+   "upset",
+   "disappointed",
+   "sigh",
+   "sighing",
+   "its so over",
+   "giving up",
+   "it is pointless"
+  ],
+  "Angry & Fights": [
+   "angry",
+   "mad",
+   "rage",
+   "grumpy",
+   "hissing",
+   "aggressive",
+   "angry emoji",
+   "fighting",
+   "fight",
+   "punch",
+   "punching",
+   "slap",
+   "hitting",
+   "hit",
+   "attack",
+   "bonk",
+   "boxing",
+   "fighting stance",
+   "gun",
+   "shotgun",
+   "pointing gun",
+   "aiming",
+   "threat",
+   "knife",
+   "hammer",
+   "middle finger",
+   "crash out",
+   "kill"
+  ],
+  "Shocked & Scared": [
+   "shocked",
+   "surprised",
+   "surprise",
+   "astonished",
+   "wow",
+   "omg",
+   "oh my god",
+   "holy moly",
+   "disbelief",
+   "scared",
+   "terrified",
+   "horrified",
+   "panic",
+   "nervous",
+   "unbelievable",
+   "trembling",
+   "shivering"
+  ],
+  "Confused": [
+   "confused",
+   "huh",
+   "what",
+   "wat",
+   "guh",
+   "whar",
+   "wtf",
+   "head tilt",
+   "looking around",
+   "r u ok do u have brain damage",
+   "what the flip"
+  ],
+  "Smug & Judging": [
+   "smug",
+   "smirk",
+   "evil smile",
+   "evil",
+   "side eye",
+   "judging",
+   "suspicious",
+   "sus",
+   "unimpressed",
+   "squinting",
+   "scheming",
+   "evil plan",
+   "menacing",
+   "grin",
+   "deal with it"
+  ],
+  "Staring": [
+   "staring",
+   "blank stare",
+   "thousand yard stare",
+   "staring down",
+   "looking at you",
+   "live reaction",
+   "my honest reaction"
+  ],
+  "Love & Hugs": [
+   "love",
+   "kiss",
+   "kissing",
+   "hug",
+   "hugging",
+   "cuddling",
+   "heart",
+   "hearts",
+   "heart hands",
+   "in love",
+   "couple",
+   "i love you",
+   "love you",
+   "smooches",
+   "heart locket",
+   "my beloved",
+   "flirting",
+   "rizz",
+   "wink",
+   "winking",
+   "seductive",
+   "blushing"
+  ],
+  "Sleepy": [
+   "tired",
+   "sleepy",
+   "sleeping",
+   "yawning",
+   "good night",
+   "a mimir",
+   "bed time",
+   "time to sleep",
+   "falling asleep",
+   "zzz"
+  ],
+  "Hi & Bye": [
+   "hi",
+   "hello",
+   "greeting",
+   "waving",
+   "haii",
+   "howdy",
+   "meowdy",
+   "bye",
+   "gone",
+   "leaving",
+   "disappearing",
+   "walking away",
+   "out",
+   "im out",
+   "vanished",
+   "salute"
+  ],
+  "Yes, No & Shut Up": [
+   "yes",
+   "yep",
+   "nodding",
+   "agree",
+   "on god",
+   "no",
+   "nope",
+   "finger wag",
+   "shaking head",
+   "nuh uh",
+   "disagree",
+   "refusing",
+   "shut up",
+   "silence",
+   "shh",
+   "finger on lips",
+   "mewing",
+   "yapping",
+   "talking too much",
+   "didnt ask",
+   "didnt read lol",
+   "ok and",
+   "true true i agree with your statement",
+   "erm actually",
+   "ratio",
+   "stop"
+  ],
+  "Silly": [
+   "silly",
+   "tongue out",
+   "bleh",
+   "mlem",
+   "silly face",
+   "dumb face",
+   "weird face",
+   "crazy",
+   "insane",
+   "the voices",
+   "i am going insane",
+   "asylum",
+   "padded room",
+   "steam crazy",
+   "stupid",
+   "dumb",
+   "brain damage",
+   "cursed",
+   "freaky",
+   "goofy",
+   "drooling",
+   "spinning"
+  ],
+  "Food": [
+   "eating",
+   "hungry",
+   "food",
+   "munching",
+   "drinking",
+   "drink",
+   "soda",
+   "burger",
+   "hamburger",
+   "pizza",
+   "sandwich",
+   "bread",
+   "cake",
+   "ice cream",
+   "milk",
+   "beer",
+   "cooking",
+   "baking",
+   "cookies",
+   "watermelon",
+   "strawberry",
+   "delicious",
+   "coke",
+   "pepsi",
+   "thirsty",
+   "mcdonalds",
+   "sushi",
+   "meat"
+  ],
+  "Explosions & Chaos": [
+   "explosion",
+   "boom",
+   "bomb",
+   "nuclear",
+   "exploding",
+   "grenade",
+   "fire",
+   "flamethrower",
+   "on fire",
+   "burning",
+   "chaos",
+   "crash",
+   "plane crash",
+   "flashbang",
+   "fail"
+  ],
+  "Cool & Fancy": [
+   "sunglasses",
+   "cool",
+   "swag",
+   "suit",
+   "fancy",
+   "tie",
+   "bow tie",
+   "fixing tie",
+   "gigachad",
+   "chad",
+   "sigma",
+   "muscles",
+   "absolute cinema",
+   "smoking",
+   "cigarette",
+   "cigar",
+   "military",
+   "gold chain",
+   "gangster",
+   "gym",
+   "zyzz",
+   "elegant",
+   "top hat",
+   "lock in",
+   "locked in",
+   "focus",
+   "focused",
+   "diva",
+   "slay",
+   "flexing",
+   "epic",
+   "soldier",
+   "army",
+   "lowtiergod",
+   "smart",
+   "an expert move"
+  ],
+  "On the Move": [
+   "running",
+   "jumping",
+   "jump",
+   "falling",
+   "sliding",
+   "climbing",
+   "flying",
+   "coming at you",
+   "driving",
+   "drift",
+   "swimming",
+   "backflip",
+   "flip",
+   "walking",
+   "dragging",
+   "trampoline",
+   "skydiving",
+   "zoomies",
+   "chase",
+   "riding",
+   "spinning",
+   "boing",
+   "skateboard"
+  ],
+  "Petting & Please": [
+   "petting",
+   "head pat",
+   "pat pat",
+   "belly rub",
+   "chin scratch",
+   "head rub",
+   "stroking",
+   "please",
+   "begging",
+   "praying",
+   "paw",
+   "handshake",
+   "fist bump",
+   "boop",
+   "im sorry",
+   "sorry",
+   "pay attention to me",
+   "massage",
+   "squishing",
+   "give me your paw"
+  ],
+  "Weird & Creepy": [
+   "weird",
+   "strange",
+   "creepy",
+   "scary",
+   "spooky",
+   "cursed",
+   "alien",
+   "aliens",
+   "skinwalker",
+   "la creatura",
+   "backrooms",
+   "uncanny",
+   "skeleton",
+   "skull",
+   "creature",
+   "jumpscare",
+   "mitosis",
+   "no ears",
+   "demon",
+   "devil",
+   "cringe",
+   "vomit",
+   "behind you"
+  ],
+  "Cute Cats": [
+   "cat+cute"
+  ],
+  "Other Animals": [
+   "dog",
+   "dogs",
+   "puppy",
+   "rabbit",
+   "rabbits",
+   "bunny",
+   "capybara",
+   "hamster",
+   "rat",
+   "mouse",
+   "chinchilla",
+   "ferret",
+   "hedgehog",
+   "otter",
+   "seal",
+   "sea lion",
+   "fox",
+   "duck",
+   "ducks",
+   "ducklings",
+   "duckling",
+   "goose",
+   "bird",
+   "pigeon",
+   "pelican",
+   "penguin",
+   "monkey",
+   "gorilla",
+   "orangutan",
+   "horse",
+   "frog",
+   "fish",
+   "shark",
+   "pet shark",
+   "pig",
+   "bear",
+   "polar bear",
+   "beaver",
+   "lion",
+   "tiger",
+   "wolf",
+   "anteater",
+   "beetle",
+   "serval",
+   "snake",
+   "chick",
+   "chicken",
+   "dolphins",
+   "dinosaur"
+  ],
+  "Gaming": [
+   "overwatch",
+   "valorant",
+   "cs go",
+   "tf2",
+   "minecraft",
+   "league of legends",
+   "voltaic",
+   "rank",
+   "aim",
+   "aim training",
+   "kovaaks",
+   "gaming",
+   "gamer",
+   "video game",
+   "skill issue",
+   "mario",
+   "sonic",
+   "eggman",
+   "zelda",
+   "donkey kong",
+   "clash royale",
+   "fortnite time",
+   "pubg",
+   "resident evil",
+   "dark souls",
+   "among us",
+   "club penguin",
+   "call of duty",
+   "sea of thieves",
+   "garrys mod",
+   "rust",
+   "warhammer",
+   "space marine",
+   "gg",
+   "skill issue"
+  ],
+  "Movies, Shows & Anime": [
+   "spongebob",
+   "the simpsons",
+   "shrek",
+   "disney",
+   "tom and jerry",
+   "tom",
+   "scooby doo",
+   "toy story",
+   "mike wazowski",
+   "ratatouille",
+   "lightning mcqueen",
+   "megamind",
+   "penguins of madagascar",
+   "minion",
+   "boss baby",
+   "garfield",
+   "breaking bad",
+   "saul goodman",
+   "dexter",
+   "peaky blinders",
+   "tommy shelby",
+   "homelander",
+   "patrick bateman",
+   "jarvis",
+   "iron man",
+   "thanos",
+   "harry potter",
+   "gandalf",
+   "star wars",
+   "lego batman",
+   "jurassic park",
+   "parks and rec",
+   "avatar",
+   "anime",
+   "powerpuff girls",
+   "pingu",
+   "kermit",
+   "angry birds",
+   "shaolin soccer",
+   "spies in disguise",
+   "frozen",
+   "annoying orange",
+   "monsters inc",
+   "cars",
+   "batman",
+   "superhero",
+   "dragon ball",
+   "demon slayer",
+   "kakegurui",
+   "the boys",
+   "spongebob",
+   "mojo jojo"
+  ],
+  "Discord & Server": [
+   "discord",
+   "discord mod",
+   "discord server",
+   "server",
+   "this server everyday",
+   "voice chat",
+   "waiting for the chat to revive",
+   "dead chat xd",
+   "blocked",
+   "block",
+   "you left me on read",
+   "dont dm me",
+   "dont react me",
+   "embed failure",
+   "epic embed lose",
+   "gif war",
+   "stealing gif",
+   "another easy steal",
+   "ban",
+   "follow the rules",
+   "discord message",
+   "discord reactions",
+   "repost",
+   "mods",
+   "me and my favourite server member",
+   "compelling argument however it happens that i have a higher rank role",
+   "shut up and post memes",
+   "bait or low iq",
+   "damn bro that's crazy",
+   "keep bullying me",
+   "this person is seeking attention",
+   "chatting",
+   "typing",
+   "you comment like that we ban you",
+   "if i had mod this chat would be kept under control",
+   "that one guy sitting alone in vc with a music bot at 3am"
+  ]
+ },
+ "leftovers": {
+  "Other Cats": [
+   "cat"
+  ]
+ }
+}
