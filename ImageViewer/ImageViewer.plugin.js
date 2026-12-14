@@ -1,7 +1,7 @@
 /**
  * @name ImageViewer
  * @description A better image viewer. Scroll to zoom, drag to move around, click the image to close, and it shows the file name, resolution and size.
- * @version 1.1.0
+ * @version 1.1.1
  * @author Tomi
  */
 
@@ -14,6 +14,7 @@ const ZOOM_STEP = 1.2;
 const MAX_ZOOM = 25;
 const KEY_PAN_PX = 100;
 const WAIT_FOR_VIEWER_MS = 20000;
+const VIEWER_KEY = "Media Viewer Modal"; // what discord calls the viewer in its list of open windows
 
 const CSS = `
 .iv-details {
@@ -36,7 +37,7 @@ module.exports = class ImageViewer {
     this.abort = new AbortController();
     DOM.addStyle(this.meta.name, CSS);
     this.missingTimer = setTimeout(() => this.broke("The image viewer"), 60 * 1000); // cancelled once it's found
-    Webpack.waitForModule(Webpack.Filters.bySource('"Media Viewer Modal"'), { signal: this.abort.signal, defaultExport: false })
+    Webpack.waitForModule(Webpack.Filters.bySource(`"${VIEWER_KEY}"`), { signal: this.abort.signal, defaultExport: false })
       .then(mod => {
         clearTimeout(this.missingTimer);
         const key = Object.keys(mod ?? {}).find(k => typeof mod[k] === "function");
@@ -93,6 +94,7 @@ module.exports = class ImageViewer {
   // the first time, the viewer's code still has to load, so wait for it to show up
   waitForViewer(items) {
     this.detach();
+    this.watchClosing();
     const tryAttach = () => {
       const modal = document.querySelector('[class*="carouselModal"]');
       const media = modal?.querySelector('[class*="mediaArea"] img, [class*="mediaArea"] video');
@@ -103,7 +105,38 @@ module.exports = class ImageViewer {
     if (tryAttach()) return;
     const obs = new MutationObserver(() => { if (tryAttach()) this.stopWaiting(); });
     obs.observe(document.body, { childList: true, subtree: true });
-    this.waiting = { obs, timer: setTimeout(() => { this.stopWaiting(); this.broke("The image viewer", "it opened but looks different"); }, WAIT_FOR_VIEWER_MS) };
+    this.waiting = { obs, timer: setTimeout(() => this.checkViewer(), WAIT_FOR_VIEWER_MS) };
+  }
+
+  // nothing showed up for a while. that's only a problem if the viewer is still open and we don't recognize it
+  checkViewer() {
+    if (!this.viewerOpen()) return this.detach();
+    const stillLoading = document.querySelector('[class*="carouselModal"] [class*="mediaArea"], [role="dialog"] [class*="spinner"]');
+    if (stillLoading) {
+      this.waiting.timer = setTimeout(() => this.checkViewer(), WAIT_FOR_VIEWER_MS);
+      return;
+    }
+    this.detach();
+    this.broke("The image viewer", "it opened but looks different");
+  }
+
+  viewerOpen() {
+    const open = this.windows?.getState();
+    if (!open) return !!document.querySelector('[role="dialog"]'); // can't tell, so guess
+    return !!open.default?.some(w => w.key === VIEWER_KEY);
+  }
+
+  // onClose covers the X, esc and clicking next to the image, but not closing it while it's
+  // still loading or forwarding the image. so also check discord's list of open windows
+  watchClosing() {
+    this.windows ??= Object.values(Webpack.getByKeys("doesTopModalAllowNavigation") ?? {}).find(x => x?.getState && x.subscribe);
+    if (!this.windows) return;
+    let wasOpen = this.viewerOpen();
+    this.unwatch = this.windows.subscribe(() => {
+      const open = this.viewerOpen();
+      if (wasOpen && !open) this.detach();
+      wasOpen = open;
+    });
   }
 
   stopWaiting() {
@@ -142,6 +175,8 @@ module.exports = class ImageViewer {
   }
 
   detach() {
+    this.unwatch?.();
+    this.unwatch = null;
     this.stopWaiting();
     const v = this.viewer;
     if (!v) return;
